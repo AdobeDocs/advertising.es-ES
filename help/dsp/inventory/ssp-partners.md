@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # Socios de SSP
@@ -44,7 +44,7 @@ Una plataforma de suministro (SSP) es una plataforma de tecnología publicitaria
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul] o Adobe Advertising | Compatibilidad con PG | Global | USD, EUR, AUD, GBP | Escritorio de vídeo, móvil y CTV |
 | [!DNL Google Authorized Buyers] (anteriormente [!DNL Google AdX]) | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC y EU - 89185975 | Compatibilidad con PG | Global | USD, BRL | Equipo de escritorio con audio y equipo móvil<br><br>Equipo de escritorio con pantalla y equipo móvil<br><br>Equipo de escritorio con video, equipo móvil y CTV |
 | [!DNL GumGum] |  | Adobe Advertising | — | Global | USD | Mostrar escritorio y móvil<br><br>Escritorio de vídeo y móvil |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | Global | USD | Muestre equipos de escritorio y dispositivos móviles<br><br>equipos de escritorio con video, equipos móviles y CTV |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | Global | USD | Muestre equipos de escritorio y dispositivos móviles<br><br>equipos de escritorio con video, equipos móviles y CTV |
 | [!DNL Magnite DV+] | [!DNL Magnite] (anteriormente [!DNL Rubicon]) | [!DNL TubeMogul] o Adobe Advertising | Compatibilidad con PG | Global | USD | Equipo de escritorio con audio y equipo móvil<br><br>Equipo de escritorio con pantalla y equipo móvil<br><br>Equipo de escritorio con video, equipo móvil y CTV |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] (anteriormente [!DNL Telaria] y [!DNL Tremor]) | [!DNL TubeMogul] o Adobe Advertising | Compatibilidad con PG | Global | AUD, USD | Escritorio de vídeo, móvil y CTV |
 | [!DNL Microsoft Monetize] | [!DNL Microsoft] (anteriormente [!DNL Xandr], [!DNL AppNexus]) | ID del asiento de vídeo: 9094<br>ID del asiento de visualización: 3939 | — | Global | USD | Muestre equipos de escritorio y dispositivos móviles<br><br>equipos de escritorio con video, equipos móviles y CTV |
