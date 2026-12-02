@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # (Nueva IU) Administrar las cuentas de red de publicidad a través de la conexión API
@@ -122,9 +122,9 @@ Para habilitar o deshabilitar la actividad en una cuenta, cambiar los parámetro
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**.
 
-1. Seleccione la cuenta de cualquiera de las siguientes maneras:
+1. Select la cuenta de cualquiera de las siguientes maneras:
 
-   * Seleccione la casilla de verificación situada junto al nombre de la cuenta y, a continuación, haga clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas.
+   * Select activó la casilla de verificación situada junto al nombre de la cuenta y, a continuación, hizo clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas.
 
    * Mantenga el cursor sobre el nombre de la cuenta, haga clic en **...** y, a continuación, haga clic en **[!UICONTROL Edit]**.
 
@@ -154,7 +154,7 @@ Para actualizar la conexión de red de publicidad o los permisos de actualizaci�
 
    * (Cuando faltan permisos) Haga clic en el icono de advertencia de la columna **[!UICONTROL Access Level]** y, a continuación, haga clic en **[!UICONTROL Update Access]**.
 
-   * (En la configuración de la cuenta) Seleccione la casilla de verificación situada junto al nombre de la cuenta y haga clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas, o mantenga el cursor sobre el nombre de la cuenta, haga clic en **...** y, a continuación, haga clic en **[!UICONTROL Edit]**. En la ficha **[!UICONTROL Account Details]**, en **[!UICONTROL Account Authentication]**, haga clic en **[!UICONTROL Re authenticate]**.
+   * (En la configuración de la cuenta) Select la casilla de verificación situada junto al nombre de la cuenta y hacer clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas, o mantener el cursor sobre el nombre de la cuenta, hacer clic en **...** y, a continuación, hacer clic en **[!UICONTROL Edit]**. En la ficha **[!UICONTROL Account Details]**, en **[!UICONTROL Account Authentication]**, haga clic en **[!UICONTROL Re authenticate]**.
 
 1. Complete el inicio de sesión en la ventana emergente utilizando las credenciales del anunciante y conceda el acceso a la cuenta solicitada.
 
@@ -172,17 +172,17 @@ Al habilitar una cuenta de red de publicidad, Search, Social y Commerce sincroni
 
    * (Desde la vista [!UICONTROL Accounts]):
 
-     * (Para habilitar la cuenta) Seleccione la casilla de verificación situada junto al nombre de la cuenta y, a continuación, haga clic en **[!UICONTROL Enable]** en la barra de herramientas de acciones en masa.
+     * (Para habilitar la cuenta) Select activa la casilla de verificación situada junto al nombre de la cuenta y, a continuación, hace clic en **[!UICONTROL Enable]** en la barra de herramientas de acciones en masa.
 
-     * (Para deshabilitar la cuenta) Seleccione la casilla de verificación situada junto al nombre de la cuenta y, a continuación, haga clic en **[!UICONTROL Disable]** en la barra de herramientas de acciones en masa.
+     * (Para deshabilitar la cuenta) Select activa la casilla de verificación situada junto al nombre de la cuenta y, a continuación, hace clic en **[!UICONTROL Disable]** en la barra de herramientas de acciones en masa.
 
    * (Desde la configuración de la cuenta):
 
-     1. Seleccione la cuenta de cualquiera de las siguientes maneras:
+     1. Select la cuenta de cualquiera de las siguientes maneras:
 
         * Mantenga el cursor sobre el nombre de la cuenta, haga clic en **...** y, a continuación, haga clic en **[!UICONTROL Edit]**.
 
-        * Seleccione la casilla de verificación situada junto al nombre de la cuenta y, a continuación, haga clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas.
+        * Select activó la casilla de verificación situada junto al nombre de la cuenta y, a continuación, hizo clic en **[!UICONTROL Edit]** en la barra de herramientas de acciones masivas.
 
      1. En la ficha **[!UICONTROL Account Details]**, active **[!UICONTROL Account Enabled]** para habilitar la cuenta o desactívela para deshabilitarla.
 
@@ -262,7 +262,9 @@ La configuración de la cuenta varía según la red de anuncios. Es posible que 
 
 (Visible mientras crea una cuenta que utiliza la autenticación emergente) Conéctese a la red de publicidad con las credenciales del anunciante. La pestaña muestra el estado de la conexión e incluye **[!UICONTROL Open login again]** para volver a abrir la ventana emergente de inicio de sesión.
 
-### Ficha [!UICONTROL Select Accounts]/[!UICONTROL Account Details]
+### Ficha [!UICONTROL Select Accounts]/[!UICONTROL Account Details] {#account-details}
+
+Para las cuentas de [!DNL ChatGPT Ads], la ficha se denomina **[!UICONTROL Enter Account Details]**.
 
 **[!UICONTROL Account Name]:** Nombre que se mostrará para la cuenta en Search, Social y Commerce.
 
@@ -271,6 +273,16 @@ La configuración de la cuenta varía según la red de anuncios. Es posible que 
 >Si tiene una integración de Search, Social y Commerce-Adobe Analytics y cambia el nombre de la cuenta de búsqueda, pida al equipo de cuenta de Adobe que actualice la asignación.
 
 **[!UICONTROL Linked Ad Accounts]:** (visible mientras crea una cuenta que usa autenticación emergente) La cuenta de red de anuncios que se va a sincronizar. Elija entre las cuentas de publicidad vinculadas a su inicio de sesión en la red.
+
+**[!UICONTROL Access Key]:** ([!DNL ChatGPT Ads] cuentas solamente; obligatorio) La clave de acceso utilizada para conectarse a la cuenta de publicidad. Las cuentas de [!DNL ChatGPT Ads] no utilizan autenticación emergente.
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]:** ([!DNL ChatGPT Ads] cuentas solamente) Si se habilita el seguimiento basado en sufijos de página de aterrizaje. El seguimiento está desactivado de forma predeterminada para las cuentas nuevas. También puede configurar el seguimiento de campañas individuales en la [pestaña [!UICONTROL Campaign Tracking] de la campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+Para especificar parámetros de dirección URL de la página de aterrizaje adicionales, use [campaign-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md) o [ad group-level [!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md).
+
+>[!NOTE]
+>
+>Para [!DNL ChatGPT Ads], esta configuración de seguimiento es independiente de la creación de [píxeles](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md) y [eventos de conversión](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md). Para enviar datos de campaña a [!DNL Adobe Analytics], seleccione también grupos de informes en la ficha [[!UICONTROL Set up Adobe Analytics]](#adobe-analytics).
 
 **[Detalles de inicio de sesión]:** ([!DNL Yandex] cuentas solamente) Las credenciales de la cuenta que se van a usar:
 
@@ -298,6 +310,8 @@ La configuración de la cuenta varía según la red de anuncios. Es posible que 
 
 ## Ficha [!UICONTROL Setup Tracking]
 
+*No disponible para las cuentas de [!DNL ChatGPT Ads]. Configure el seguimiento en la ficha [[!UICONTROL Enter Account Details]](#account-details) en su lugar.*
+
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
 **[!UICONTROL Search, Social, & Commerce Tracking]:** Si se habilita o no el seguimiento mediante el servicio de seguimiento de conversión de Adobe Advertising. Este método genera ID únicos de seguimiento de clics y redirige a los usuarios al servidor de Adobe Advertising con fines de seguimiento antes de enviarlos a la página de aterrizaje del cliente. Este método tiene opciones de seguimiento predeterminadas que se pueden personalizar de forma opcional y también se pueden especificar parámetros para anexar a cada dirección URL.
@@ -320,7 +334,7 @@ Para habilitar esta característica, active **[Habilitar seguimiento]**.
 >* Si cambia de [!UICONTROL Standard] a [!UICONTROL Token], o viceversa, debe volver a generar las direcciones URL de seguimiento para la cuenta.
 >* Puede anular la configuración de nivel de cuenta en el nivel de campaña.
 
-**[!UICONTROL Auto Update]:** (cuando el seguimiento de Search, Social y Commerce está habilitado) Estandariza las direcciones URL de seguimiento para comprobar la compatibilidad entre exploradores y servidores. Search, Social y Commerce cargan automáticamente lo siguiente en la red de anuncios durante la siguiente sincronización: (a) parámetros de seguimiento de Search, Social y Commerce para plantillas de seguimiento y los mismos parámetros añadidos a las direcciones URL finales o (b) nuevas direcciones URL de destino incrustadas con el código de seguimiento de Search, Social y Commerce. Para anunciantes con una [integración Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=es) y una configuración de ID de AMO del lado del servidor (s_kwcid), la carga también incluye [parámetros de ID de AMO](/help/integrations/analytics/ids.md#amo-id) para sus cuentas de [!DNL Google Ads] y [!DNL Microsoft Advertising]. La configuración predeterminada en el nivel de cuenta se hereda de la configuración de seguimiento del anunciante. Puede anular la configuración de nivel de cuenta en el nivel de campaña.
+**[!UICONTROL Auto Update]:** (cuando el seguimiento de Search, Social y Commerce está habilitado) Estandariza las direcciones URL de seguimiento para comprobar la compatibilidad entre exploradores y servidores. Search, Social y Commerce cargan automáticamente lo siguiente en la red de anuncios durante la siguiente sincronización: (a) parámetros de seguimiento de Search, Social y Commerce para plantillas de seguimiento y los mismos parámetros añadidos a las direcciones URL finales o (b) nuevas direcciones URL de destino incrustadas con el código de seguimiento de Search, Social y Commerce. Para anunciantes con una [integración Adobe Advertising-Adobe Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html) y una configuración de ID de AMO del lado del servidor (s_kwcid), la carga también incluye [parámetros de ID de AMO](/help/integrations/analytics/ids.md#amo-id) para sus cuentas de [!DNL Google Ads] y [!DNL Microsoft Advertising]. La configuración predeterminada en el nivel de cuenta se hereda de la configuración de seguimiento del anunciante. Puede anular la configuración de nivel de cuenta en el nivel de campaña.
 
 Las direcciones URL de seguimiento se actualizan a diario solo para las entidades que no están sincronizadas (es decir, las nuevas entidades que se añadieron y las entidades existentes cuyas propiedades han cambiado). Por lo tanto, si cambia esta configuración de deshabilitada a habilitada para un anunciante, cuenta o campaña existente, las direcciones URL de seguimiento no se actualizan para las entidades existentes que ya están sincronizadas. Para agregar el seguimiento a las direcciones URL de entidades sincronizadas existentes, póngase en contacto con el equipo de cuenta de Adobe y solicite un proceso de sincronización manual único. El proceso de carga automática gestiona los cambios futuros.
 
@@ -365,11 +379,13 @@ Las cuentas que usan el rastreo de clics de Adobe Advertising deben incluir el i
 >* La plantilla de seguimiento en el nivel más granular anula los valores en todos los niveles superiores. Por ejemplo, si tanto la configuración de la cuenta como la configuración de la palabra clave incluyen un valor, se aplica el valor de la palabra clave.
 >* Si actualiza una plantilla de seguimiento en el nivel de anuncio, vínculo de sitio o palabra clave, los anuncios relevantes se vuelven a enviar para su revisión. Puede actualizar las plantillas de seguimiento en los niveles de cuenta, campaña o grupo de publicidad sin volver a enviar los anuncios para su aprobación.
 
-## Ficha [!UICONTROL Set up Adobe Analytics]
+## Ficha [!UICONTROL Set up Adobe Analytics] {#adobe-analytics}
 
 Esta configuración está disponible para anunciantes con una [[!DNL Adobe Analytics for Advertising] integración](/help/integrations/analytics/overview.md).
 
 **[!UICONTROL Adobe Analytics Report Suite]:** (opcional) uno o más grupos de informes de Analytics a los que Search, Social y Commerce envían los datos que recopila de la red de publicidad, incluidas las clasificaciones de entidades y los datos de clics de la cuenta. Esta característica solo está disponible para las redes de publicidad admitidas.<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+Para las cuentas de [!DNL ChatGPT Ads], seleccione los grupos de informes que recibirán los datos de campaña y active **[!UICONTROL Enable Tracking]** en la ficha [[!UICONTROL Enter Account Details]](#account-details).
 
 Para que los datos aparezcan en los grupos de informes, ya sea (a) la función de ID de AMO del lado del servidor debe estar configurada para la cuenta o (b) la configuración de nivel de anunciante a &quot;[!UICONTROL Enable Advertising reporting in Analytics]&quot; debe estar habilitada. Además, la cuenta del anunciante [!DNL Analytics] debe estar configurada para recibir datos de Search, Social y Commerce. Para obtener más información, póngase en contacto con el equipo de cuenta de Adobe.
 

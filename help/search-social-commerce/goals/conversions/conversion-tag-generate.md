@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nueva IU) Generar e implementar una etiqueta de seguimiento de conversión de Adobe Advertising
@@ -28,6 +28,8 @@ Cree una etiqueta de conversión independiente para cada conjunto de métricas q
 >Esta característica no agrega etiquetas de imagen ni etiquetas [!DNL JavaScript] a las páginas web del anunciante. Proporcione las etiquetas al anunciante o a la agencia con una lista de páginas web en las que insertar cada una. Las etiquetas deben añadirse según el procedimiento normal del anunciante para actualizar páginas web.
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 1. En la barra de herramientas principal, haga clic en **[!UICONTROL Conversion Tag]**.
 
@@ -77,13 +79,13 @@ Cuando se realiza el seguimiento de varias métricas, se unen mediante un signo 
 
 Puede configurar el seguimiento de conversiones para Search, Social y Commerce mediante etiquetas en Adobe Experience Platform. Las etiquetas están disponibles para los clientes de Adobe CX Enterprise como una función incluida que añade valor.
 
-Se requieren las siguientes tareas para configurar las etiquetas de seguimiento de conversión de Búsqueda, Social y Commerce desde la interfaz de usuario de Experience Platform o desde la interfaz de usuario de Recopilación de datos de Experience Platform. Para obtener información e instrucciones completas para configurar las etiquetas, consulte la Guía de etiquetas de Experience Platform, que comienza con &quot;[Información general sobre etiquetas](https://experienceleague.adobe.com/es/docs/experience-platform/tags/home)&quot; y &quot;[Guía de inicio rápido](https://experienceleague.adobe.com/es/docs/experience-platform/tags/get-started/quick-start)&quot;.
+Se requieren las siguientes tareas para configurar las etiquetas de seguimiento de conversión de Búsqueda, Social y Commerce desde la interfaz de usuario de Experience Platform o desde la interfaz de usuario de Recopilación de datos de Experience Platform. Para obtener información e instrucciones completas para configurar las etiquetas, consulte la Guía de etiquetas de Experience Platform, que comienza con &quot;[Información general sobre etiquetas](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot; y &quot;[Guía de inicio rápido](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)&quot;.
 
 >[!PREREQUISITES]
 >
 >Para instalar la extensión de etiqueta necesaria, solicite al administrador de la organización acceso a las funciones de recopilación de datos en la interfaz de usuario, incluido el permiso `manage_properties`.
 
-1. En la [IU de recopilación de datos](https://experience.adobe.com/#/data-collection/), instale la [extensión](https://experienceleague.adobe.com/es/docs/experience-platform/tags/ui/extensions/overview) de Adobe Advertising:
+1. En la [IU de recopilación de datos](https://experience.adobe.com/#/data-collection/), instale la [extensión](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview) de Adobe Advertising:
 
    1. En la propiedad aplicable, abra el catálogo de extensiones y seleccione **Adobe Advertising**.
 
@@ -99,7 +101,7 @@ Se requieren las siguientes tareas para configurar las etiquetas de seguimiento 
 
    1. En la sección Configuración de eventos:
 
-      1. Seleccione los siguientes valores:
+      1. Select tiene los siguientes valores:
 
          **Extensión:** `Core`
 
@@ -131,7 +133,7 @@ Se requieren las siguientes tareas para configurar las etiquetas de seguimiento 
 
          **Nombre de propiedad de conversión:** El nombre de la propiedad de conversión (por ejemplo, `form_completes`).
 
-         **Valor:** Valor numérico de la propiedad de conversión (por ejemplo `1` para realizar el seguimiento de form_completes) o elija un [elemento de datos](https://experienceleague.adobe.com/es/docs/experience-platform/tags/ui/data-elements) existente.
+         **Valor:** Valor numérico de la propiedad de conversión (por ejemplo `1` para realizar el seguimiento de form_completes) o elija un [elemento de datos](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements) existente.
 
       1. Haga clic en **Conservar cambios**.
 

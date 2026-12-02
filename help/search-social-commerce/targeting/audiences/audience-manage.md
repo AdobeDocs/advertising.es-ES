@@ -1,6 +1,6 @@
 ---
 title: Administrar audiencias
-description: Obtenga información acerca de la biblioteca de audiencias y cómo administrar las audiencias admitidas para Google Ads y Microsoft Advertising.
+description: Obtenga información acerca de la biblioteca de audiencias y cómo administrar las audiencias admitidas para [!DNL Google Ads], [!DNL Microsoft Advertising] y [!DNL ChatGPT Ads].
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # Administrar audiencias
 
-*[!DNL Google Ads]y [!DNL Microsoft Advertising] solo cuentas*
+Solo cuentas de *[!DNL Google Ads], [!DNL Microsoft Advertising] y [!DNL ChatGPT Ads]*
 
 Una audiencia es un grupo de usuarios que puedes usar como [objetivo](audience-targets-manage.md) o [exclusión](audience-exclusions.md) para campañas compatibles y grupos de anuncios en la misma red publicitaria. La red de anuncios determina el tamaño de la audiencia a la que se debe dirigir.
 
+Para [!DNL ChatGPT Ads], seleccione audiencias que desee incluir o excluir en la [configuración de campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), en lugar de en las vistas [!UICONTROL Targets] y [!UICONTROL Exclusions].
+
 ## Acerca de la vista [!UICONTROL Library] {#audience-view-about}
 
-La vista [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] enumera las audiencias del anunciante seleccionado. Para ver las audiencias [!DNL Google Ads] y [!DNL Microsoft Advertising], seleccione **[!UICONTROL All Other Network]** en el menú **[!UICONTROL Network]**.
+La vista [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library] enumera las audiencias del anunciante seleccionado.
 
-La biblioteca incluye [!DNL Google Ads] audiencias basadas en datos de clientes, en el mercado y similares, y [!DNL Microsoft Advertising] audiencias de remarketing, remarketing dinámico, personalizadas, de coincidencia de clientes, en el mercado y similares.
+### Audiencias por red
 
-Para ver los datos se requiere el permiso [!UICONTROL View Audiences]. Para seleccionar filas y eliminar audiencias compatibles se requiere el permiso [!UICONTROL Edit Audience Library].
+Utilice el menú **[!UICONTROL Network]** para elegir las audiencias que desea ver:
+
+* **[!UICONTROL All Other Network]:** audiencias de [!DNL Google Ads] y [!DNL Microsoft Advertising], incluidas:
+
+  * **[!DNL Google Ads]:** audiencias basadas en datos del cliente, en el mercado y similares.
+
+  * **[!DNL Microsoft Advertising]:** remarketing, remarketing dinámico, personalizado, coincidencia de clientes, en el mercado y audiencias similares.
+
+* **[!UICONTROL ChatGPT Ads]:** audiencias de lista de clientes que pertenecen a cuentas individuales de [!DNL ChatGPT Ads].
+
+### Permisos necesarios
+
+* **[!UICONTROL View Audiences]:** Ver datos de audiencia.
+
+* **[!UICONTROL Edit Audience Library]:** Crear audiencias, seleccionar filas y eliminar audiencias admitidas.
 
 ### Acciones disponibles
+
+* [Crear una  [!DNL ChatGPT Ads] audiencia personalizada a partir de una lista de clientes](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Puede utilizar audiencias basadas en las siguientes fuentes de datos:
 
 * **Listas de correos electrónicos de Adobe Campaign:** El equipo de tu cuenta de Adobe puede ayudarte a configurar un flujo de trabajo para crear y actualizar una audiencia de coincidencia de clientes de [!DNL Google Ads] desde una lista de correo electrónico de [!DNL Campaign]. El flujo de trabajo está configurado en [!DNL Campaign], no en la biblioteca de audiencias. Consulte &quot;[Crear una audiencia afín de clientes a partir de una lista de correo electrónico de Adobe Campaign](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)&quot;.
 
-* **Listas de datos de clientes:** Los anunciantes con cuentas elegibles de [!DNL Google Ads] o [!DNL Microsoft Advertising] pueden usar audiencias de coincidencia de clientes basadas en archivos CSV que contienen identificadores principales de sus sistemas de administración de la relación con los clientes (CRM).
+* **Listas de datos de clientes:** Los anunciantes con cuentas elegibles de [!DNL Google Ads] o [!DNL Microsoft Advertising] pueden usar audiencias de coincidencia de clientes basadas en archivos CSV que contienen identificadores principales de sus sistemas de administración de la relación con los clientes (CRM). [!DNL ChatGPT Ads] cuentas admiten [audiencias personalizadas creadas a partir de listas de clientes CSV o TXT](#audience-chatgpt-create).
 
 * **Listas de remarketing dinámico:** Los anunciantes con cuentas de [!DNL Microsoft Advertising] pueden usar audiencias basadas en usuarios que interactuaron recientemente con sus productos, como visores de productos o compradores anteriores. Estas audiencias requieren la etiqueta de seguimiento de conversión y audiencia JavaScript de la red de anuncios en las páginas web relevantes.
 
@@ -86,7 +104,53 @@ Puede utilizar audiencias basadas en las siguientes fuentes de datos:
 
 >[!NOTE]
 >
->Search, Social y Commerce no almacenan los datos de clientes que se cargan o los datos de clientes de [!DNL Adobe] segmentos utilizados para crear o editar una audiencia.
+>Para las audiencias [!DNL Google Ads] y [!DNL Microsoft Advertising], Search, Social y Commerce no almacenan los datos de clientes que usted carga o los datos de clientes de [!DNL Adobe] segmentos utilizados para crear o editar una audiencia.
+
+## Crear una audiencia personalizada [!DNL ChatGPT Ads] a partir de una lista de clientes {#audience-chatgpt-create}
+
+*Los anuncios de [!DNL ChatGPT] son una característica piloto de[!DNL OpenAI]*
+
+Cree una audiencia personalizada a partir de una lista de clientes para segmentar o excluir personas en sus [!DNL ChatGPT Ads] campañas. La creación de una audiencia requiere el permiso [!UICONTROL Edit Audience Library].
+
+No puede editar una audiencia [!DNL ChatGPT Ads] después de crearla. Para usar una lista de clientes diferente, crea una audiencia nueva y actualiza la [configuración de la campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md).
+
+### Preparación del archivo de audiencia
+
+Utilice un archivo CSV o TXT de hasta 500 MB. Los identificadores admitidos son direcciones de correo electrónico y números de teléfono sin procesar o con hash SHA-256, e ID de publicidad de Android (GAID) sin procesar.
+
+* **CSV:** incluye encabezados que identifican los datos de cada columna. Los encabezados admitidos son `email`, `phone_number`, `phone`, `email_sha256`, `phone_number_sha256` y `gaid`.
+
+* **TXT:** Incluya un identificador por línea, sin fila de encabezado. Seleccionará el tipo de identificador al cargar el archivo.
+
+### Cargar la lista y crear la audiencia
+
+1. En el menú principal, haga clic en **[!UICONTROL Targeting]>[!UICONTROL Audiences]** y luego haga clic en la ficha **[!UICONTROL Library]**.
+
+1. Select **[!UICONTROL ChatGPT Ads]** del menú **[!UICONTROL Network]**.
+
+1. Haga clic en **[!UICONTROL Create Audience]**.
+
+1. En **[!UICONTROL Basic Settings]**, seleccione [!DNL ChatGPT Ads] y la cuenta.
+
+1. En **[!UICONTROL Audience Details]**, escriba un **[!UICONTROL Audience Name]** y un **[!UICONTROL Description]** opcional.
+
+1. Lea las directivas de privacidad vinculadas de [!DNL Adobe] y [!DNL ChatGPT] y, a continuación, active la casilla de verificación para indicar que acepta los términos correspondientes.
+
+1. Para **[!UICONTROL Audience file]**, seleccione el archivo de su dispositivo o red.
+
+1. (Solo archivos TXT) Select **[!UICONTROL Identifier type]**: *[!UICONTROL Email]*, *[!UICONTROL Phone]*, *[!UICONTROL Android advertising ID (GAID)]*, *[!UICONTROL Hashed Email (SHA-256)]* o *[!UICONTROL Hashed Phone (SHA-256)]*.
+
+1. Haga clic en **[!UICONTROL Upload File]** y espere a que finalice la carga.
+
+1. Haga clic en **[!UICONTROL Review and Save]**.
+
+1. Revise la configuración. Para cambiar una configuración, haga clic en **[!UICONTROL Edit]** en la sección correspondiente.
+
+1. Haga clic en **[!UICONTROL Create]**.
+
+El procesamiento puede tardar un poco. En la vista [!UICONTROL Library], haga clic en **[!UICONTROL Refresh]** para actualizar los datos de audiencia.
+
+Después del procesamiento, seleccione la audiencia en **[!UICONTROL Include audience]** o **[!UICONTROL Exclude audience]** en la [configuración de campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md). La audiencia debe pertenecer a la misma cuenta que la campaña y cumplir los requisitos de elegibilidad para la inclusión o exclusión.
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -157,7 +221,7 @@ Each [!DNL Adobe] audience can be used for only one [!DNL Google Ads] audience. 
 
    1. Ask an [!DNL Adobe] administrator or account manager to enable customer match audiences for the advertiser.
 
-   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=es){target="_blank"} version 2.0 or higher.
+   1. Implement the [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} version 2.0 or higher.
 
    1. Deploy the following tag as high as possible on the advertiser's webpages from which the audience should be tracked:
 
@@ -270,9 +334,9 @@ Puede eliminar [!DNL Microsoft Advertising] audiencias de remarketing dinámico 
 
 1. En el menú principal, haga clic en **[!UICONTROL Targeting]>[!UICONTROL Audiences]** y luego haga clic en la ficha **[!UICONTROL Library]**.
 
-1. Seleccione **[!UICONTROL All Other Network]** del menú **[!UICONTROL Network]**.
+1. Select **[!UICONTROL All Other Network]** del menú **[!UICONTROL Network]**.
 
-1. Seleccione la casilla de verificación situada junto a una audiencia de remarketing dinámico.
+1. Select activa la casilla de verificación situada junto a una audiencia de remarketing dinámico.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Delete]**.
 
@@ -282,11 +346,11 @@ Puede eliminar [!DNL Microsoft Advertising] audiencias de remarketing dinámico 
 
 Copie la información visible en las filas seleccionadas, según los filtros aplicados y las columnas visibles en la vista. La información se guarda como valores separados por tabulaciones (TSV).
 
-1. Active la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
+1. Select activa la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
->* [Administrar destinatarios de audiencia para campañas y grupos de anuncios](audience-targets-manage.md)
->* [Administrar exclusiones de audiencia para campañas y grupos de anuncios](audience-exclusions.md)
+>* [Administrar destinatarios para [!DNL Google Ads] y [!DNL Microsoft Advertising]](audience-targets-manage.md)
+>* [Administrar exclusiones de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]](audience-exclusions.md)

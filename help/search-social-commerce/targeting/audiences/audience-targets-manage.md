@@ -1,5 +1,5 @@
 ---
-title: Administrar destinatarios de audiencia para campañas y grupos de anuncios
+title: Administrar destinos de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]
 description: Obtenga información sobre cómo administrar los objetivos de audiencia y sus ajustes de oferta para Google Ads y Microsoft Advertising.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# Administrar destinatarios de audiencia para campañas y grupos de anuncios
+# Administrar destinos de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads]y [!DNL Microsoft Advertising] solo cuentas*
+
+>[!NOTE]
+>
+>Los procedimientos de esta página no se aplican a [!DNL ChatGPT Ads]. Para dirigirse a audiencias personalizadas en una campaña de [!DNL ChatGPT Ads], selecciónelas en la configuración &quot;[!UICONTROL Include audience]&quot; en [configuración de campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), en lugar de en la vista [!UICONTROL Targets].
 
 [!DNL Google Ads] campañas y grupos de anuncios, y [!DNL Microsoft Advertising] grupos de anuncios, pueden dirigirse a [audiencias](audience-manage.md) específicas desde la misma red de anuncios. La red de anuncios determina el tamaño de la audiencia a la que se debe dirigir.
 
@@ -99,9 +103,9 @@ Puede editar uno o más objetivos de audiencia a la vez. Los cambios se aplican 
 
 1. En el menú principal, haga clic en **[!UICONTROL Targeting]>[!UICONTROL Audiences]** y luego haga clic en la ficha **[!UICONTROL Targets]**.
 
-1. Seleccione la casilla de verificación situada junto a cada destino que desee editar.
+1. Select activa la casilla de verificación situada junto a cada destino que se va a editar.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Edit]**.
 
@@ -123,7 +127,7 @@ Puede pausar un público objetivo activo para deshabilitar las pujas por ese des
 
 1. (Opcional) Filtre la lista para incluir destinos de audiencia específicos.
 
-1. Seleccione la casilla de verificación situada junto a cada destino cuyo estado desee cambiar.
+1. Select activa la casilla de verificación situada junto a cada destino cuyo estado desee cambiar.
 
 1. En la barra de herramientas de acciones masivas, haga clic en una de las siguientes opciones:
 
@@ -139,7 +143,7 @@ Puede pausar un público objetivo activo para deshabilitar las pujas por ese des
 
 Copie la información visible en las filas seleccionadas, según los filtros aplicados y las columnas visibles en la vista. La información se guarda como valores separados por tabulaciones (TSV).
 
-1. Active la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
+1. Select activa la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Copy]**.
 
@@ -157,9 +161,9 @@ Para [!UICONTROL Increase] y [!UICONTROL Decrease], escriba un valor no negativo
 
 Para un valor establecido, el 0 % no ajusta la oferta. Otros valores admitidos van del -90 % al 900 %. Por ejemplo, si la oferta en el nivel de palabra clave es 1 USD y el ajuste de oferta de audiencia es 50 %, la oferta para esa audiencia aumenta a 1,50 USD.
 
-**[!UICONTROL Status]:** Selecciona **[!UICONTROL Active]** para habilitar la puja o **[!UICONTROL Paused]** para deshabilitar la puja para el destino.
+**[!UICONTROL Status]:** Select **[!UICONTROL Active]** para habilitar las pujas o **[!UICONTROL Paused]** para deshabilitar las pujas para el destino.
 
 >[!MORELIKETHIS]
 >
 >* [Administrar audiencias](audience-manage.md)
->* [Administrar exclusiones de audiencia para campañas y grupos de anuncios](audience-exclusions.md)
+>* [Administrar exclusiones de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]](audience-exclusions.md)

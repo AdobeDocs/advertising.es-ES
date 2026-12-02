@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '950'
 ht-degree: 0%
 ---
 # (Nueva IU) Administrar las métricas de conversión de un anunciante
@@ -59,7 +59,9 @@ De la lista de métricas de conversión disponibles, cada usuario con acceso a l
 
 ## Ver las métricas de conversión rastreadas de un anunciante
 
-* En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 Se muestran todas las métricas de conversión recopiladas para el anunciante y los diferentes nombres para mostrar asignados a él. Cada fila de métrica incluye el origen de la métrica.
 
@@ -74,6 +76,8 @@ No puede eliminar un nombre para mostrar existente.
 >Para [métricas de [!DNL Google Analytics]](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md), cualquier cambio manual en el nombre para mostrar se sobrescribirá si actualiza o vuelve a autenticar la integración. Del mismo modo, se omitirán los cambios de nombre dentro de [!DNL Google Analytics] a menos que [actualice](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md) o [vuelva a autenticar](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md) la integración.
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 1. Filtrar la lista [de la barra de herramientas](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) o de un [encabezado de columna](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
 
@@ -91,6 +95,8 @@ No puede eliminar un nombre para mostrar existente.
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
+
    Se muestran todas las métricas de conversión que se han recopilado para el anunciante y todos los nombres diferentes que se han especificado para mostrarlos.
 
 1. (Opcional) Filtre la lista [de la barra de herramientas](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md) o de un [encabezado de columna](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md).
@@ -101,9 +107,9 @@ No puede eliminar un nombre para mostrar existente.
 
    * Para mostrar u ocultar varias métricas, haga lo siguiente:
 
-     1. Seleccione la casilla de verificación situada junto a cada métrica de conversión.
+     1. Select activa la casilla de verificación situada junto a cada métrica de conversión.
 
-        Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+        Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
      1. En la barra de herramientas de acciones masivas, haga clic en ![Visibilidad](/help/search-social-commerce/assets/visible.png "Visibilidad") para mostrar las métricas o en ![Visibilidad desactivada](/help/search-social-commerce/assets/visibility-off.png "Visibilidad desactivada") para ocultarlas.
 
@@ -116,6 +122,8 @@ Puede descargar la siguiente información sobre las conversiones rastreadas: el 
 ### Generación de un informe con las filas de datos filtradas
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 1. Especifique las conversiones cuyos datos desee descargar:
 
@@ -139,6 +147,8 @@ Puede descargar la siguiente información sobre las conversiones rastreadas: el 
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
+
 1. En la barra de herramientas situada encima de la tabla de datos, haga clic en ![Descargar informe](/help/search-social-commerce/assets/download.png "Descargar informe") **[!UICONTROL Reports]**.
 
 1. En la lista [!UICONTROL Recently Generated] del cuadro de diálogo [!UICONTROL Grid Reports], haga clic en ![Descargar](/help/search-social-commerce/assets/download.png "Descargar") junto al nombre del archivo.
@@ -148,6 +158,8 @@ Puede descargar la siguiente información sobre las conversiones rastreadas: el 
 ### Eliminar un informe completado
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 1. En la barra de herramientas situada encima de la tabla de datos, haga clic en ![Descargar](/help/search-social-commerce/assets/download.png "Descargar") **[!UICONTROL Reports]**.
 
