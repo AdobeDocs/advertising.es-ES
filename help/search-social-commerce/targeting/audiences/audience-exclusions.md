@@ -1,5 +1,5 @@
 ---
-title: Administración de exclusiones de audiencia para campañas y grupos de anuncios
+title: Administrar exclusiones de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]
 description: Obtenga información sobre las exclusiones de audiencia de Google Ads y Microsoft Advertising, incluido cómo eliminar las exclusiones de Google Ads.
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# Administración de exclusiones de audiencia para campañas y grupos de anuncios
+# Administrar exclusiones de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]
 
 *[!DNL Google Ads]y [!DNL Microsoft Advertising] solo cuentas*
+
+>[!NOTE]
+>
+>Los procedimientos de esta página no se aplican a [!DNL ChatGPT Ads]. Para excluir audiencias personalizadas de una campaña [!DNL ChatGPT Ads], selecciónelas en la configuración &quot;[!UICONTROL Exclude audience]&quot; de [configuración de campaña](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), en lugar de en la vista [!UICONTROL Exclusions].
 
 La exclusión de audiencias impide que se muestren anuncios en una campaña o grupo de anuncios a usuarios de una [audiencia](audience-manage.md) específica.
 
@@ -93,9 +97,9 @@ Puede eliminar una o más [!DNL Google Ads] exclusiones de audiencia. No se admi
 
 1. (Opcional) Filtre la lista para incluir exclusiones de audiencia específicas.
 
-1. Seleccione la casilla de verificación situada junto a cada exclusión [!DNL Google Ads] que desee eliminar. No incluya exclusiones de otra red publicitaria en la selección.
+1. Select muestra la casilla de verificación situada junto a cada exclusión [!DNL Google Ads] que se va a eliminar. No incluya exclusiones de otra red publicitaria en la selección.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Delete]**.
 
@@ -105,11 +109,11 @@ Puede eliminar una o más [!DNL Google Ads] exclusiones de audiencia. No se admi
 
 Copie la información visible en las filas seleccionadas, según los filtros aplicados y las columnas visibles en la vista. La información se guarda como valores separados por tabulaciones (TSV).
 
-1. Active la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
+1. Select activa la casilla de verificación situada junto a cada fila cuyos datos desee copiar.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Copy]**.
 
 >[!MORELIKETHIS]
 >
 >* [Administrar audiencias](audience-manage.md)
->* [Administrar destinatarios de audiencia para campañas y grupos de anuncios](audience-targets-manage.md)
+>* [Administrar destinatarios para [!DNL Google Ads] y [!DNL Microsoft Advertising]](audience-targets-manage.md)

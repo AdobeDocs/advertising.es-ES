@@ -4,9 +4,9 @@ user-guide-title: Guía de Advertising DSP
 user-guide-description: Obtenga información acerca las principales funciones, tareas, configuraciones y otros recursos necesarios para administrar, optimizar e informar las estrategias de anuncio en pantalla con Advertising DSP.
 breadcrumb-title: Guía de DSP
 index: true
-source-git-commit: bb51f0b99f757eb01d3132c1c998479600f3f487
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1116'
+source-wordcount: '1135'
 ht-degree: 3%
 ---
 
@@ -112,6 +112,10 @@ ht-degree: 3%
 + Anuncios de conversación (Beta) {#conversational-ads}
   + [Administrar [!DNL ChatGPT] cuentas de anuncios conversacionales](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [Administrar  [!DNL ChatGPT] campañas de anuncios conversacionales, grupos de anuncios y anuncios](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
+  + [Crear un píxel de seguimiento para  [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
+  + [Crear un evento de conversión para  [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)
+  + [Administrar audiencias personalizadas para  [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/audience-manage.md)
+  + [Ver el historial de cambios de  [!DNL ChatGPT Ads]](/help/dsp/campaign-management/conversational-ads/change-history-view.md)
 + Optimización {#optimization}
   + [Optimización de las campañas con Advertising DSP](/help/dsp/optimization/optimization-how-dsp-optimizes-campaigns.md)
   + [Objetivos de optimización y cómo utilizarlos](/help/dsp/optimization/optimization-goals.md)

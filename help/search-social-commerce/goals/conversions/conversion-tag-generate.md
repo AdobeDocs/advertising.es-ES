@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # (Nueva IU) Generar e implementar una etiqueta de seguimiento de conversión de Adobe Advertising
@@ -28,6 +28,8 @@ Cree una etiqueta de conversión independiente para cada conjunto de métricas q
 >Esta característica no agrega etiquetas de imagen ni etiquetas [!DNL JavaScript] a las páginas web del anunciante. Proporcione las etiquetas al anunciante o a la agencia con una lista de páginas web en las que insertar cada una. Las etiquetas deben añadirse según el procedimiento normal del anunciante para actualizar páginas web.
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
+
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
 
 1. En la barra de herramientas principal, haga clic en **[!UICONTROL Conversion Tag]**.
 
@@ -99,7 +101,7 @@ Se requieren las siguientes tareas para configurar las etiquetas de seguimiento 
 
    1. En la sección Configuración de eventos:
 
-      1. Seleccione los siguientes valores:
+      1. Select tiene los siguientes valores:
 
          **Extensión:** `Core`
 

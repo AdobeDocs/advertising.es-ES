@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # Carga de datos de conversión sin conexión para conversiones mejoradas
@@ -30,15 +30,17 @@ Puede cargar los datos de conversión sin conexión de origen, incluidas las dir
 
 1. En el menú principal, haga clic en **[!UICONTROL Goals]>[!UICONTROL Conversions]**.
 
+1. Haga clic en la ficha **[!UICONTROL Other Networks]**.
+
 1. Sobre la tabla de datos, haga clic en **[!UICONTROL Set up Conversion]**.
 
 1. Especifique la configuración de carga de datos:
 
    1. En la ficha [!UICONTROL Basic Details]:
 
-      1. Seleccione [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
+      1. Select [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*.
 
-      1. Seleccione [!UICONTROL Platform]: *[!UICONTROL Google]* o *[!UICONTROL Microsoft]*.
+      1. Select [!UICONTROL Platform]: *[!UICONTROL Google]* o *[!UICONTROL Microsoft]*.
 
       1. Haga clic en **[!UICONTROL Next]**.
 
@@ -48,7 +50,7 @@ Puede cargar los datos de conversión sin conexión de origen, incluidas las dir
 
          Puede editar el archivo para incluir los datos, guardar los cambios y, a continuación, cargar el archivo en la cuenta de red de publicidad especificada.
 
-      1. Seleccione la cuenta de red de publicidad a la que se cargarán los datos.
+      1. Select la cuenta de la red de publicidad a la que se cargarán los datos.
 
       1. En el cuadro [!UICONTROL Upload Conversion File], realice una de las acciones siguientes:
 
@@ -64,7 +66,7 @@ Puede cargar los datos de conversión sin conexión de origen, incluidas las dir
 
 1. En el menú principal, haga clic en **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** y luego haga clic en la ficha **[!UICONTROL Upload]**.
 
-1. Seleccione la red de publicidad y, a continuación, la cuenta.
+1. Select la red de anuncios y, a continuación, la cuenta.
 
 1. (Opcional) Para descargar una plantilla con todos los [campos de datos necesarios](#enhanced-conversions-leads-data) en formato [!DNL Microsoft Excel], haga clic en **[!UICONTROL View Template]** y, a continuación, descargue el archivo según el procedimiento normal del explorador.
 

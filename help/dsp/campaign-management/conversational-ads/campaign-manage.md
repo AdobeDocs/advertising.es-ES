@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cb25ab04e8fef5d00935e5325a897b1de97e2674
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1188'
+source-wordcount: '1539'
 ht-degree: 0%
 ---
 # Administrar [!DNL ChatGPT Ads] campañas de anuncios conversacionales, grupos de anuncios y anuncios
@@ -25,11 +25,9 @@ Se le factura por el uso de [!DNL ChatGPT Ads] al final del mes con el resto de 
 
 ## La vista [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] {#campaign-views-about}
 
-La vista [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] incluye tres fichas: [!UICONTROL Campaigns], [!UICONTROL Ad Groups] y [!UICONTROL Ads]. Cada pestaña enumera las campañas, grupos de anuncios o publicidades de la cuenta seleccionada, junto con los datos de rendimiento del intervalo de fechas seleccionado. Los datos de rendimiento a nivel de campaña, grupo de anuncios y anuncio incluyen [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Spend], [!UICONTROL CTR], [!UICONTROL Avg CPC] y [!UICONTROL Avg CPM].
+La vista [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] incluye tres fichas: [!UICONTROL Campaigns], [!UICONTROL Ad Groups] y [!UICONTROL Ads]. Cada pestaña enumera las campañas, grupos de anuncios o publicidades de la cuenta seleccionada, junto con los datos de rendimiento del intervalo de fechas seleccionado. Los datos de rendimiento a nivel de campaña, grupo de anuncios y anuncio incluyen [!UICONTROL Impressions], [!UICONTROL Clicks], [!UICONTROL Conversions], [!UICONTROL Media Cost], [!UICONTROL Total Cost], [!UICONTROL CTR], [!UICONTROL Avg CPC] y [!UICONTROL Avg CPM].
 
->[!NOTE]
->
->* Las organizaciones configuradas para ver los valores de impuestos en las vistas Informes no los verán para [!DNL ChatGPT Ads]. Calcule los valores de impuestos manualmente.
+[!UICONTROL Media Cost] es el gasto de medios. [!UICONTROL Total Cost] incluye gasto en medios, [!DNL Adobe] cargos por tecnología e impuestos estimados. Los valores de costo están en la moneda de la cuenta [!DNL ChatGPT Ads].
 
 ### Acciones disponibles
 
@@ -54,6 +52,8 @@ La vista [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns] incluye t
 ### Crear una campaña de anuncios conversacionales de [!DNL ChatGPT Ads] {#campaign-create}
 
 Al crear una campaña, puede crear su primer grupo de publicidad y su primer anuncio. Cada paso crea esa entidad en cuanto hace clic en **[!UICONTROL Next]**, por lo que no puede volver a un paso anterior; si necesita cambiar algo posteriormente, edítela una vez que se cierre el asistente.
+
+Para una campaña con el objetivo [!UICONTROL Conversions], primero [cree un evento de conversión](conversion-event-create.md) para la cuenta.
 
 1. En el menú principal, haga clic en **[!UICONTROL Conversational Ads Beta]**.
 
@@ -101,7 +101,7 @@ Al crear una campaña, puede crear su primer grupo de publicidad y su primer anu
 
 1. Mantenga el cursor sobre la fila y haga clic en **[!UICONTROL ...]>[!UICONTROL Edit]**.
 
-1. Edite cualquiera de las [configuraciones de campaña](#campaign-settings), [configuraciones de grupo de anuncios](#ad-group-settings) y [configuraciones de anuncios](#ad-settings).
+1. Editar la [configuración de campaña](#campaign-settings).
 
 1. Haga clic en **[!UICONTROL Save]**.
 
@@ -111,13 +111,29 @@ Al crear una campaña, puede crear su primer grupo de publicidad y su primer anu
 
 **[!UICONTROL Campaign type]:** (solo lectura) *Estándar* es el único tipo disponible.
 
-**[!UICONTROL Objective]:** Métrica en la que se debe enfocar la campaña: *Alcanzar* o *Clics*. El objetivo determina el tipo de oferta para los grupos de publicidad de la campaña.
+**[!UICONTROL Objective]:** Métrica en la que se debe enfocar la campaña: *Alcanzar*, *Clics* o *Conversiones*. El objetivo determina las [estrategias de oferta de grupo de anuncios disponibles](#ad-group-settings). No puede cambiar el objetivo después de crear la campaña.
 
-**[!UICONTROL Locations]:** (opcional) una o más ubicaciones específicas para el destino. Para segmentar todas las ubicaciones, deje esta configuración vacía. Para especificar una ubicación específica, escriba al menos dos letras que aparezcan en cualquier parte dentro del nombre y, a continuación, haga clic en el nombre dentro de los resultados de búsqueda.
+**[!UICONTROL Billing event]:** (Campañas solo con el objetivo [!UICONTROL Conversions]) Cargo: *Clics (CPC)* (predeterminado) o *Impresiones (CPM)*. No puede cambiar el evento de facturación después de crear la campaña. Las campañas con el objetivo [!UICONTROL Reach] se facturan por impresiones y las campañas con el objetivo [!UICONTROL Clicks] por clics.
+
+**[!UICONTROL Conversion event]** o **[!UICONTROL Conversion events]:** [eventos de conversión](conversion-event-create.md) de la cuenta que se utilizarán para la campaña:
+
+* Las campañas con el objetivo [!UICONTROL Conversions] requieren un evento para optimizarlas. No puede cambiar el evento después de crear la campaña.
+
+* Las campañas con el objetivo [!UICONTROL Reach] o [!UICONTROL Clicks] pueden, opcionalmente, rastrear varios eventos. Puede cambiar los eventos seleccionados más adelante.
+
+**[!UICONTROL Locations]:** (Opcional) Uno o más países, estados o ciudades a los que dirigirse. Para segmentar todas las ubicaciones admitidas excepto cualquier exclusión, deje este ajuste vacío. Para buscar una ubicación, escriba al menos dos caracteres en el nombre y, a continuación, seleccione la ubicación en los resultados de búsqueda.
+
+**[!UICONTROL Excluded locations]:** (Opcional) Uno o más países, estados o ciudades en los que no quieres publicar anuncios. Busque y seleccione ubicaciones de la misma manera que para [!UICONTROL Locations].
+
+**[!UICONTROL Platforms]:** Las plataformas en las que se ejecutan los anuncios: *aplicación de Android*, *web de Android*, *web de escritorio*, *aplicación de iOS* y *web de iOS*. Todas las plataformas están seleccionadas de forma predeterminada. Select debe tener al menos una plataforma.
+
+**[!UICONTROL Include audience]:** (opcional) una o más [audiencias personalizadas](audience-manage.md) para segmentar. Solo se pueden incluir las audiencias listas con al menos 25 000 usuarios coincidentes.
+
+**[!UICONTROL Exclude audience]:** (opcional) una o más [audiencias personalizadas](audience-manage.md) que se excluirán. Las audiencias deben estar listas, pero no hay un recuento mínimo de usuarios coincidentes para las exclusiones. No se puede incluir y excluir a la misma audiencia.
 
 **[!UICONTROL Budget type]:** *Presupuesto diario* o *Presupuesto de por vida*.
 
-**[!UICONTROL Budget]:** El presupuesto para el tipo de presupuesto especificado. El valor debe ser mayor que cero (0).
+**[!UICONTROL Budget]:** Presupuesto para el tipo de presupuesto especificado, en la divisa de la cuenta. El valor debe ser mayor que cero (0).
 
 **[!UICONTROL Start date]:** Fecha en la que comienza la campaña, en la zona horaria de la cuenta.
 
@@ -161,11 +177,19 @@ Al crear una campaña, puede crear su primer grupo de publicidad y su primer anu
 
 **[!UICONTROL Ad group name]:** Un nombre único para el grupo de anuncios. El nombre debe incluir al menos tres caracteres.
 
-**[!UICONTROL Maximum CPC bid]** o **[!UICONTROL Maximum CPM bid]:** La cantidad máxima que pagarás por cada clic o por 1.000 impresiones. El valor debe ser mayor que cero (0). El objetivo de la campaña determina el campo de oferta: *Clics* campañas muestran **[!UICONTROL Maximum CPC bid]**, y *Alcanzar* campañas muestran **[!UICONTROL Maximum CPM bid]**.
+**[!UICONTROL Bid strategy]:** (Campañas con el objetivo [!UICONTROL Clicks] o [!UICONTROL Conversions] solamente) Cómo se establecen las ofertas:
 
->[!TIP]
->
->Las pujas más altas pueden ganar más subastas.
+* **[!UICONTROL Autobid]:** (El valor predeterminado para los nuevos grupos de anuncios) Establece automáticamente las ofertas para obtener la mayor cantidad de clics o conversiones, según el objetivo de la campaña, dentro del presupuesto de la campaña.
+
+* **[!UICONTROL Target CPC]:** (Campañas solo con el objetivo [!UICONTROL Clicks]) Optimiza hacia un costo promedio por clic.
+
+* **[!UICONTROL Target CPA]:** (Campañas solo con el objetivo [!UICONTROL Conversions]) Optimiza hacia un costo promedio por conversión.
+
+Los grupos de anuncios existentes que usan una oferta máxima manual también muestran [!UICONTROL Manual: Max bid]. La cantidad de la oferta es de solo lectura y se mantiene a menos que cambie a [!UICONTROL Autobid], [!UICONTROL Target CPC] o [!UICONTROL Target CPA], según corresponda.
+
+**[!UICONTROL Target CPC]** o **[!UICONTROL Target CPA]:** (Al seleccionar una estrategia de oferta de destino) El importe promedio que desea pagar por clic o conversión, en la moneda de la cuenta. El valor debe ser mayor que cero (0). Los clics o las conversiones individuales pueden costar más o menos que el objetivo; el objetivo no es una oferta máxima.
+
+**[!UICONTROL Maximum CPM bid]:** (Campañas solo con el objetivo [!UICONTROL Reach]) La cantidad máxima que pagará por 1000 impresiones, en la moneda de la cuenta. El valor debe ser mayor que cero (0). Las pujas más altas pueden ganar más subastas.
 
 **[!UICONTROL Context hints]:** (opcional) una descripción de las conversaciones, temas o palabras clave para los que sus productos o servicios son relevantes. Estas sugerencias guían la coincidencia, pero no son reglas de segmentación de coincidencia exacta.
 
@@ -262,3 +286,6 @@ Volver a mostrar la lista de campañas, grupos de anuncios o anuncios cuando otr
 >[!MORELIKETHIS]
 >
 >* [Administrar cuentas de anuncios conversacionales](account-manage.md)
+>* [Crear un evento de conversión](conversion-event-create.md)
+>* [Administrar audiencias personalizadas](audience-manage.md)
+>* [Ver historial de cambios](change-history-view.md)
