@@ -212,7 +212,7 @@ Se crea una audiencia [!DNL Google Ads] independiente para cada segmento [!DNL A
 
    1. Pida a un administrador de [!DNL Adobe] o a un administrador de cuentas que habiliten audiencias de coincidencia de clientes para el anunciante.
 
-   1. Implemente el [Servicio de identidad de Adobe Experience Platform](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} versión 2.0 o superior.
+   1. Implemente el [Servicio de identidad de Adobe Experience Platform](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=es){target="_blank"} versión 2.0 o superior.
 
    1. Implemente la siguiente etiqueta lo más alto posible en las páginas web del anunciante desde las que se debe realizar el seguimiento de la audiencia:
 
