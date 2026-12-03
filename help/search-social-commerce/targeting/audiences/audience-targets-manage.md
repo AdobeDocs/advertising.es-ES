@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # Administrar destinos de audiencia para [!DNL Google Ads] y [!DNL Microsoft Advertising]
@@ -41,15 +41,11 @@ Un público objetivo asocia una audiencia existente con una campaña o un grupo 
 
 La vista [!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets] enumera los destinos de audiencia en la vista filtrada para el anunciante seleccionado.
 
-Para ver los datos se requiere el permiso [!UICONTROL View Audiences]. Editar, cambiar el estado y eliminar destinos requieren el permiso [!UICONTROL Edit Audience Targets].
+Para ver los datos se requiere el permiso [!UICONTROL View Audiences]. Para crear, editar, cambiar el estado y eliminar destinos se requiere el permiso [!UICONTROL Edit Audience Targets].
 
 ### Acciones disponibles
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [Configuración de destinatarios de audiencia](#audience-targets-create)
 
 * [Editar los ajustes y el estado de las ofertas de audience target](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [Copiar todos los datos de las filas seleccionadas en el portapapeles](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## Configuración de destinatarios de audiencia {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+La creación de destinos requiere el permiso [!UICONTROL Edit Audience Targets].
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. En el menú principal, haga clic en **[!UICONTROL Targeting]>[!UICONTROL Audiences]** y luego haga clic en la ficha **[!UICONTROL Targets]**.
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. Haga clic en **[!UICONTROL Create Target]**.
 
-1. Click **[!UICONTROL Create Target]**.
+1. En **[!UICONTROL Basic Settings]**, seleccione la red publicitaria y la cuenta.
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. Select tiene una o más audiencias de la cuenta. Puede buscar en la lista.
 
-1. Select one or more audiences from the account. You can search the list.
+   Las audiencias de coincidencia de cliente de [!DNL Google Ads] solo están disponibles para campañas de búsqueda y compras.
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select debe usar al menos una campaña o grupo de anuncios para segmentar:
 
-1. Select the campaigns or ad groups to target:
+   * Para seleccionar una campaña, haga clic en el círculo de selección que hay junto a ella en la columna **[!UICONTROL Campaigns]**.
 
-   * Select each applicable campaign or ad group for inclusion.
+   * Para seleccionar grupos de anuncios individuales, haga clic en la flecha situada junto a una campaña para mostrar la columna **[!UICONTROL Adgroups]** y, a continuación, haga clic en el círculo de selección situado junto a cada grupo de anuncios aplicable.
 
-   * To view a campaign's ad groups, expand the campaign.
+   * Para buscar campañas o grupos de anuncios específicos, haga clic en el icono de filtro en el encabezado de columna correspondiente e introduzca el texto de búsqueda.
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   Sus selecciones aparecen bajo **[!UICONTROL Included]** en el área **[!UICONTROL Selection]**. Puede seleccionar campañas y sus grupos de publicidad de forma independiente.
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. Haga clic en **[!UICONTROL Review and Save]**.
 
-1. Click **[!UICONTROL Review and Save]**.
+1. Revise las selecciones. Para realizar cambios, haga clic en **[!UICONTROL Edit]** en la sección correspondiente.
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. Haga clic en **[!UICONTROL Create]**.
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+Para establecer opcionalmente un ajuste de oferta después de crear los destinos, [edite los destinos](#audience-targets-edit).
 
 ## Editar los ajustes y el estado de las ofertas de audience target {#audience-targets-edit}
 
 Puede editar uno o más objetivos de audiencia a la vez. Los cambios se aplican a todos los destinos seleccionados.
+
+También puede editar el ajuste de oferta de un solo destino directamente en la tabla de datos haciendo clic en su valor en la columna **[!UICONTROL Bid Adjustment]**.
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Puede editar uno o más objetivos de audiencia a la vez. Los cambios se aplican 
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Edit]**.
 
-1. Edite **[!UICONTROL Bid Modifier]**, **[!UICONTROL Status]** o ambos. Ver [editar configuración](#audience-targets-edit-settings).
+1. Edite la [configuración de audience target](#audience-targets-edit-settings).
 
    Deje un campo sin cambiar para conservar el valor existente.
 
-1. (Opcional) Expanda **[!UICONTROL ADDITIONAL DETAILS]** e introduzca **[!UICONTROL Project Name]** y **[!UICONTROL Description]**.
-
 1. Haga clic en **[!UICONTROL Save]**.
-
-También puede editar el ajuste de oferta de un solo destino directamente en la tabla de datos haciendo clic en su valor en la columna **[!UICONTROL Bid Adjustment]**.
 
 ## Cambiar el estado de los objetivos de audiencia o eliminarlos {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Copie la información visible en las filas seleccionadas, según los filtros apl
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Copy]**.
 
-## Configuración de edición de destino de audiencia {#audience-targets-edit-settings}
+## Configuración de destinatario de audiencia {#audience-targets-edit-settings}
+
+*Destinos de audiencia existentes*
 
 **[!UICONTROL Bid Modifier]:** Cómo cambiar el ajuste de oferta de audiencia:
 
@@ -162,6 +154,12 @@ Para [!UICONTROL Increase] y [!UICONTROL Decrease], escriba un valor no negativo
 Para un valor establecido, el 0 % no ajusta la oferta. Otros valores admitidos van del -90 % al 900 %. Por ejemplo, si la oferta en el nivel de palabra clave es 1 USD y el ajuste de oferta de audiencia es 50 %, la oferta para esa audiencia aumenta a 1,50 USD.
 
 **[!UICONTROL Status]:** Select **[!UICONTROL Active]** para habilitar las pujas o **[!UICONTROL Paused]** para deshabilitar las pujas para el destino.
+
+Al editar un solo destino, se selecciona su estado actual. Cuando edita varios destinos, el campo muestra inicialmente **[!UICONTROL No change]**.
+
+**[!UICONTROL Project Name]:** Un nombre opcional para el trabajo de edición, disponible en **[!UICONTROL ADDITIONAL DETAILS]**. Se genera automáticamente un nombre que puede cambiar.
+
+**[!UICONTROL Description]:** Una descripción opcional del trabajo de edición, disponible en **[!UICONTROL ADDITIONAL DETAILS]**.
 
 >[!MORELIKETHIS]
 >
