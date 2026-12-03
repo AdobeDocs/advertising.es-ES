@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '400'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # Administrar audiencias personalizadas para [!DNL ChatGPT Ads]
@@ -83,5 +83,6 @@ Al eliminar una audiencia, se archiva en [!DNL OpenAI]. No se puede deshacer la 
 
 >[!MORELIKETHIS]
 >
+>* [Acerca de [!DNL ChatGPT Ads] en DSP](about.md)
 >* [Administrar campañas de anuncios conversacionales](campaign-manage.md)
 >* [Administrar cuentas de anuncios conversacionales](account-manage.md)
