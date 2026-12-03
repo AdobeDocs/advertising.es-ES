@@ -1,6 +1,6 @@
 ---
 title: Administrar cuentas de anuncios conversacionales de [!DNL ChatGPT Ads]
-description: Aprenda a crear y administrar cuentas para [!DNL ChatGPT Ads] anuncios de tarjetas de chat, una función beta que coloca anuncios dentro de las conversaciones del asistente de IA.
+description: Aprenda a crear y administrar cuentas de anuncios conversacionales de ChatGPT Ads y a configurar los ajustes de la cuenta en DSP.
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
     internal-label: Advertising
@@ -10,36 +10,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1062'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Administrar cuentas de anuncios conversacionales de [!DNL ChatGPT Ads]
 
 *característica de Beta*
 
-A través de la integración de Adobe DSP con [!DNL OpenAI Ads], puede ejecutar [!DNL ChatGPT Ads] anuncios de tarjetas de chat, que aparecen dentro de [!DNL ChatGPT] conversaciones. Para esta función, DSP crea una cuenta de publicidad conversacional y compra contenido en nombre de la organización. No podrás acceder a la cuenta de publicidad desde ads.openai.com. Utilice esta característica para probar los medios de IA sin establecer una relación directa con [!DNL ChatGPT Ads].
-
-Administrará sus cuentas de anuncios conversacionales de [!DNL ChatGPT Ads], incluidas sus campañas, grupos de anuncios y anuncios, por separado de sus campañas normales de DSP, que tienen una estructura diferente. También [verás datos de rendimiento de [!DNL ChatGPT Ads] campañas, grupos de anuncios y anuncios](campaign-manage.md#campaign-views-about) por separado de tus campañas de DSP.
-
-En [!UICONTROL Conversational Ads], también puedes [crear píxeles de seguimiento](conversion-pixel-create.md) y [eventos de conversión](conversion-event-create.md), [administrar audiencias personalizadas](audience-manage.md) y [ver el historial de cambios](change-history-view.md) de tus cuentas.
-
-## Idoneidad
-
-Lo siguiente determina la idoneidad para esta función:
-
-* **Clientes existentes de [!DNL Search, Social, & Commerce]:** Si tu anunciante ya usa [!DNL Search, Social, & Commerce], [crea y administra sus [!DNL ChatGPT Ads] campañas en Search, Social y Commerce](/help/search-social-commerce/manage/campaigns/campaign-manage.md) en lugar de en DSP.
-
-* **Industrias restringidas:** Los anunciantes de todas las categorías pueden crear cuentas de anuncios conversacionales. Las categorías restringidas, como servicios financieros y atención médica, requieren una revisión adicional de [!DNL OpenAI] y se aprueban caso por caso. La creación de cuentas no garantiza la entrega de anuncios.
-
-Si el anunciante seleccionado no cumple los requisitos, las pestañas [!UICONTROL Accounts] y [!UICONTROL Campaigns] indican el motivo. Puede cambiar a otro anunciante con el selector de anunciante.
-
-Para utilizar la función, póngase en contacto con el equipo de su cuenta de Adobe para iniciar el proceso de incorporación.
-
-## Factura
-
-Se le factura por el uso de [!DNL ChatGPT Ads] al final del mes con sus otras facturas, usando la divisa de facturación y la zona horaria de facturación de su cuenta de DSP (independientemente de la [divisa y la zona horaria utilizadas para la [!DNL ChatGPT Ads] cuenta](#account-settings)). Si tiene alguna pregunta sobre facturación, póngase en contacto con el equipo de su cuenta de Adobe.
+Crear y administrar [[!DNL ChatGPT Ads] cuentas de anuncios conversacionales en DSP](about.md)&quot;.
 
 ## La vista [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts] {#accounts-view}
 
@@ -119,7 +99,7 @@ Las cuentas nuevas se crean en estado pausado mientras [!DNL OpenAI] las revisa.
 
 ### Editar una cuenta de publicidad conversacional de [!DNL ChatGPT Ads] {#account-edit}
 
-Puede editar el nombre de la cuenta, el nombre comercial legal, el nombre de la marca, el sitio web y el icono de favoritos de una cuenta una vez que la haya creado.
+Puede editar el nombre de cuenta, el nombre comercial legal, el nombre de marca, el sitio web, el icono de favoritos y la configuración de seguimiento de una cuenta después de crearla.
 
 1. En el menú principal, haga clic en **[!UICONTROL Conversational Ads Beta]**.
 
@@ -131,7 +111,7 @@ Puede editar el nombre de la cuenta, el nombre comercial legal, el nombre de la 
 
 >[!IMPORTANT]
 >
->Al cambiar el nombre legal de la empresa, la marca, el sitio web o el icono de favoritos, se reinicia la revisión de la cuenta de [!DNL OpenAI]. La cuenta no volverá a mostrar anuncios hasta que se vuelva a aprobar la cuenta.
+>Al cambiar el nombre legal de la empresa, la marca, el sitio web o el icono de favoritos, se reinicia la revisión de la cuenta de [!DNL OpenAI]. La cuenta no volverá a mostrar anuncios hasta que se vuelva a aprobar la cuenta. Cambiar solo la configuración de seguimiento no reinicia la revisión de la cuenta.
 
 ### Actualizar la lista de cuentas {#account-refresh}
 
@@ -169,12 +149,17 @@ La cuenta, la empresa legal y los nombres de marca deben incluir de 2 a 1000 car
 
 Para cargar un icono, haga clic en **[!UICONTROL Upload favicon]** (cuentas nuevas) o **[!UICONTROL Replace favicon]** (cuentas existentes) y, a continuación, busque y seleccione un archivo en su dispositivo o red.
 
-**[!UICONTROL Enable Tracking]:** Si se habilita el seguimiento de forma predeterminada para las nuevas campañas. La configuración está desactivada de forma predeterminada. Las nuevas campañas comienzan con esta configuración.
+**[!UICONTROL Enable Tracking]:** Establece la configuración de seguimiento predeterminada para las nuevas campañas. Habilite el seguimiento para capturar y medir el rendimiento de la campaña mediante el seguimiento basado en sufijos de página de aterrizaje. El seguimiento está desactivado de forma predeterminada para las cuentas nuevas. Para la medición de Adobe Analytics, primero [confirme la integración del anunciante](about.md#analytics-tracking); a continuación, habilite el seguimiento en la cuenta y seleccione uno o más [!DNL Analytics] grupos de informes para usar en el seguimiento y la creación de informes.
+
+Puede habilitar o deshabilitar el seguimiento para una campaña individual en [configuración de campaña](campaign-manage.md#campaign-settings), independientemente de la configuración de la cuenta.
 
 La medición de conversión basada en píxeles requiere [píxel de seguimiento](conversion-pixel-create.md) y [evento de conversión](conversion-event-create.md) por separado.
+
+**[!UICONTROL Adobe Analytics Report Suite]:** Uno o más de los [!DNL Analytics] grupos de informes disponibles del anunciante para recibir datos de seguimiento e informes de esta cuenta de [!DNL ChatGPT Ads]. Esta selección específica de la cuenta es independiente de la configuración de integración de [!DNL Analytics] del anunciante.
 
 **[!UICONTROL I agree to these terms and conditions.]:** (solo cuentas nuevas) Casilla de verificación que indica que acepta los términos legales. Select marca la casilla de verificación para crear una cuenta.
 
 >[!MORELIKETHIS]
 >
+>* [Acerca de [!DNL ChatGPT Ads] en DSP](about.md)
 >* [Administrar campañas de anuncios conversacionales](campaign-manage.md)

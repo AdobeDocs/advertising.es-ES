@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a1a248de9e2ba8905be701a0387f2bc52e23b38c
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '145'
+source-wordcount: '147'
 ht-degree: 0%
 ---
 # Ver el historial de cambios de [!DNL ChatGPT Ads]
@@ -41,5 +41,6 @@ La tabla incluye [!UICONTROL Level], [!UICONTROL Name], [!UICONTROL Attribute], 
 
 >[!MORELIKETHIS]
 >
+>* [Acerca de [!DNL ChatGPT Ads] en DSP](about.md)
 >* [Administrar campañas de anuncios conversacionales](campaign-manage.md)
 >* [Administrar cuentas de anuncios conversacionales](account-manage.md)
