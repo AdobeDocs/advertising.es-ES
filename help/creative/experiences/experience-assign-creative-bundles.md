@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # Asignar y cancelar la asignación de paquetes creativos a un nodo final en una experiencia
@@ -68,7 +68,7 @@ Mientras [crea](experience-create-targeting.md#ai-editor) o [edita](experience-e
 
    * (Nodos con elementos creativos existentes) Mantenga el cursor sobre el cuadro del paquete creativo debajo del nodo de destino y haga clic en **[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**.
 
-1. Seleccione la casilla de verificación situada junto a cada paquete para asignarlo al nodo de destino y anule la selección de la casilla de verificación situada junto a cada paquete para anular la asignación.
+1. Select activa la casilla de verificación situada junto a cada paquete que desee asignar al nodo de destino y anula la selección de la casilla de verificación situada junto a cada paquete para anular la asignación.
 
    Solo se muestran los paquetes del tipo de paquete relevante para la experiencia (estándar o dinámica).
 
@@ -86,6 +86,7 @@ Los siguientes pasos se aplican a ambos editores. Al guardar el cuadro de diálo
 
 >[!MORELIKETHIS]
 >
+>* [Guardar y asignar anuncios generados a partir de recomendaciones](experience-performance-based-recommendations.md#save-targeted)
 >* [Agregar un nodo de destino al nivel final](experience-target-node-add-final.md)
 >* [Insertar un nodo de destino entre nodos](experience-target-node-add-inner.md)
 >* [Agregar un nodo de destino secundario entre nodos](experience-target-node-add-sibling.md)
