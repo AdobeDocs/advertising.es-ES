@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # Asigne elementos creativos a una etiqueta de anuncio para experiencias sin segmentación
@@ -46,7 +46,7 @@ Más tarde [puede personalizar las URL de seguimiento](experience-tracking-urls-
 
 1. Mantenga el cursor sobre la fila de la etiqueta de publicidad aplicable y haga clic en **[!UICONTROL + Add Creatives]**. <!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. Seleccione la casilla de verificación situada junto a cada elemento creativo que desee añadir.
+1. Select activa la casilla de verificación situada junto a cada elemento creativo que desee añadir.
 
    Solo se muestran los creativos del tipo creativo relevante para la experiencia (estándar o dinámica).
 
@@ -57,6 +57,7 @@ Más tarde [puede personalizar las URL de seguimiento](experience-tracking-urls-
 1. (Opcional) [Personalice la optimización y programación creativas de los creativos](experience-optimization-scheduling-no-targeting.md).
 
 >[!MORELIKETHIS]
+>* [Guardar y asignar anuncios generados a partir de recomendaciones](experience-performance-based-recommendations.md#save-nontargeted)
 >* [Crear manualmente una etiqueta de anuncio para un tamaño creativo aplicable](experience-tag-create-manually.md)
 >* [Personalice las direcciones URL de seguimiento para los creativos](experience-tracking-urls-no-targeting.md).
 >* [Personalizar la optimización y programación creativas para los creativos](experience-optimization-scheduling-no-targeting.md)

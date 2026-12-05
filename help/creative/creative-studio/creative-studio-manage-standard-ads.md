@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # Administrar anuncios estándar en [!UICONTROL Creative Studio]
 
 La ficha **[!UICONTROL Creatives]** en [!UICONTROL Creative Studio] es su biblioteca de anuncios en pantalla estándar generados a partir de plantillas. Desde aquí puede crear anuncios utilizando [!UICONTROL Ad Variations Generator], editar anuncios guardados, generar nuevas variaciones a partir de un anuncio existente, ver el registro de cambios, duplicar, descargar y eliminar.
+
+Los flujos de trabajo siguientes utilizan sus solicitudes de chat para generar contenido de publicidad. Para generar variaciones basadas en recomendaciones de elementos de anuncio basadas en el rendimiento, que usa un flujo de trabajo diferente, consulte &quot;[Recomendaciones basadas en el rendimiento para anuncios estándar](/help/creative/experiences/experience-performance-based-recommendations.md)&quot;.
 
 ## Creación de anuncios estándar {#create-standard-ads}
 
@@ -88,7 +90,7 @@ Debe existir al menos una plantilla de anuncio en pantalla en la biblioteca de p
 
 1. (Opcional) Utilice la barra de herramientas de lienzo para revisar los anuncios generados:
 
-   * **[!UICONTROL Brand]:** Seleccione o cambie el perfil de marca aplicado a la sesión.
+   * **[!UICONTROL Brand]:** Select o cambie el perfil de marca aplicado a la sesión.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Ajustar el nivel de zoom del lienzo.
    * **[!UICONTROL Fit to screen]:** Restablezca la vista para mostrar todos los tamaños.
    * **[!UICONTROL Replay animations]:** Reproducir animaciones de plantilla.
@@ -138,7 +140,7 @@ Debe existir al menos una plantilla de anuncio en pantalla en la biblioteca de p
    * **[!UICONTROL Language]:** (obligatorio) El idioma del contenido del anuncio.
    * **[!UICONTROL Creative Size]:** (solo lectura) Las dimensiones del anuncio.
    * **Haga clic en etiquetas:** Si la plantilla define etiquetas de clic, cada etiqueta de clic aparecerá como un campo obligatorio etiquetado con el nombre de la etiqueta. Introduzca la URL de destino de pulsación para cada etiqueta.
-   * **[!UICONTROL Label]:** etiquetas (opcionales) para organizar a los creativos. Seleccione las etiquetas existentes o escriba una etiqueta nueva y haga clic en **[!UICONTROL Add tag].**
+   * **[!UICONTROL Label]:** etiquetas (opcionales) para organizar a los creativos. Etiquetas existentes de Select o escriba una etiqueta nueva y haga clic en **[!UICONTROL Add tag].**
 
    Ficha **[!UICONTROL Attributes]**:
 

@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # Generar variaciones de creativos flexibles de HTML5
 
 Use [!UICONTROL Ad Variations Generator] para crear nuevas variaciones de un elemento creativo flexible de HTML5 existente. El asistente de IA genera y refina titulares, CTA, imágenes, colores y mucho más, y puede crear nuevas variantes de tamaño en una sola sesión. Guarde las variaciones resultantes como nuevos anuncios estándar en la biblioteca creativa.
+
+Este flujo de trabajo genera variaciones a partir de las solicitudes de chat. Para, en su lugar, actuar según las recomendaciones de elementos de anuncio basadas en el rendimiento, que usan un flujo de trabajo diferente, consulte [Recomendaciones basadas en el rendimiento para anuncios estándar](/help/creative/experiences/experience-performance-based-recommendations.md)*.
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ La acción se desactiva cuando el creativo no tiene la referencia de plantilla d
 
 1. (Opcional) Utilice la barra de herramientas de lienzo para revisar los anuncios generados:
 
-   * **[!UICONTROL Brand]:** Seleccione o cambie el perfil de marca aplicado a la sesión.
+   * **[!UICONTROL Brand]:** Select o cambie el perfil de marca aplicado a la sesión.
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]:** Ajustar el nivel de zoom del lienzo.
    * **[!UICONTROL Fit to screen]:** Restablezca la vista para mostrar todos los tamaños.
    * **[!UICONTROL Replay animations]:** Reproducir animaciones de plantilla.

@@ -3,9 +3,9 @@ role: User
 user-guide-title: Guía de Advertising Creative
 user-guide-description: Obtenga información sobre las funciones, tareas, configuraciones y otros recursos principales necesarios para utilizar Advertising Creative.
 breadcrumb-title: Guía de Creative
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -16,8 +16,8 @@ ht-degree: 4%
   + [Acerca de Adobe Advertising Creative](/help/creative/introduction/creative-about.md)
   + [Personalizar las vistas de datos](/help/creative/introduction/customize-data-views.md)
   + [Flujos de trabajo para anuncios dinámicos](/help/creative/introduction/workflow-dynamic-ads.md)
-  + [Compatibilidad con la privacidad del consumidor](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=es){target="_blank"}
-  + [Políticas y directrices](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=es){target="_blank"}
+  + [Compatibilidad con la privacidad del consumidor](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [Políticas y directrices](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
 + Creative Studio {#creative-studio}
   + [Acerca de Creative Studio](/help/creative/creative-studio/creative-studio-about.md)
   + [Metadatos de C2PA en [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [Administrar paquetes creativos](/help/creative/creative-libraries/bundle-manage.md)
 + Experiencias publicitarias {#creative-experiences}
   + [Acerca de las experiencias en Advertising Creative](/help/creative/experiences/experience-about.md)
+  + [Recomendaciones basadas en el rendimiento para anuncios estándar](/help/creative/experiences/experience-performance-based-recommendations.md)
   + Experiencias con segmentación {#experience-targeted}
     + [El diseño del árbol de decisión](/help/creative/experiences/experience-decision-tree.md)
     + [Cree una experiencia con segmentación](/help/creative/experiences/experience-create-targeting.md)
@@ -102,4 +103,4 @@ ht-degree: 4%
 + [Redireccionamiento de píxeles](/help/creative/pixels/retargeting-pixel-manage.md)
 + [Macros disponibles para URL de seguimiento](/help/creative/creative-macros.md)
 + [Obtener ayuda](/help/creative/get-help.md)
-+ [Notas de la versión de Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=es){target="_blank"}
++ [Notas de la versión de Adobe CX Enterprise](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target="_blank"}

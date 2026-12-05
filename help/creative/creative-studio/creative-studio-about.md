@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1683592f2645be8911a142b5696ad481393023c3
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '999'
+source-wordcount: '1074'
 ht-degree: 0%
 ---
 # Acerca de [!UICONTROL Creative Studio] en [!DNL Advertising Creative]
@@ -27,7 +27,7 @@ ht-degree: 0%
 
 **[!UICONTROL Templates]**: muestra todas las plantillas de anuncios de vídeo y visualización disponibles en su cuenta, con filtros por origen (Todas, Plantillas del sistema, Plantillas de usuario), estado y formato de anuncio. Puede obtener una vista previa, marcar como favorita, etiquetar, descargar y eliminar plantillas, o iniciar una sesión de generación de anuncios directamente desde una plantilla de anuncio en pantalla existente. Consulte &quot;[Administrar plantillas en Creative Studio](creative-studio-manage-templates.md)&quot;.
 
-**[!UICONTROL Assets]**: almacena imágenes, vídeo y archivos de audio utilizados en las plantillas y disponibles para adjuntarlos a los mensajes de chat de IA durante las sesiones de generación de anuncios. Puede buscar, filtrar, cargar, descargar y eliminar recursos. Consulte [Administrar recursos en Creative Studio](creative-studio-manage-assets.md).
+**[!UICONTROL Assets]**: almacena imágenes, vídeo y archivos de audio utilizados en las plantillas y disponibles para adjuntarlos a los mensajes de chat de IA durante las sesiones de generación de anuncios. Puede buscar, filtrar, cargar, descargar y eliminar recursos. Consulte &quot;[Administrar recursos en Creative Studio](creative-studio-manage-assets.md)&quot;.
 
 ## Funcionalidades clave
 
@@ -35,17 +35,19 @@ ht-degree: 0%
 
   * **Generar a partir de texto usando IA:** [Generar plantillas de anuncios en pantalla a partir de un mensaje de texto](creative-studio-manage-templates.md#template-generate-from-text), incluyendo opcionalmente un perfil de marca y una imagen. Revise varios resultados y, a continuación, abra una plantilla en el editor para personalizar y guardar una copia nueva.
 
-  * **Generar a partir de una imagen mediante IA:** [Convierta una imagen de anuncio en pantalla estática existente en una plantilla editable](creative-studio-manage-templates.md#template-generate-from-image). Seleccione un anuncio de imagen de una biblioteca de Creative, revise la plantilla generada y solicite cambios con lenguaje natural. Abra el editor de plantillas para realizar cambios manuales y guardar la plantilla.
+  * **Generar a partir de una imagen mediante IA:** [Convierta una imagen de anuncio en pantalla estática existente en una plantilla editable](creative-studio-manage-templates.md#template-generate-from-image). Select crea un anuncio de imagen desde una biblioteca de Creative, revisa la plantilla generada y solicita cambios utilizando un lenguaje natural. Abra el editor de plantillas para realizar cambios manuales y guardar la plantilla.
 
-  * **Crear plantillas de anuncios de vídeo y visualización:** Cree y administre plantillas de anuncios de visualización y plantillas de anuncios de vídeo. Al crear una plantilla, elija **[!UICONTROL Display Ad Template]** o **[!UICONTROL Video Ad Template]** para que coincida con el formato de su campaña.
+  * **Crear plantillas de anuncios de vídeo y visualización:** Cree y administre plantillas de anuncios de visualización y plantillas de anuncios de vídeo. Al crear una plantilla, elija [!UICONTROL Display Ad Template] o [!UICONTROL Video Ad Template] para que coincida con el formato de su campaña.
 
-  * **Importar plantillas de HTML5:** Importe plantillas de anuncios de HTML5 existentes cargándolas como archivos ZIP. El cuadro de diálogo **[!UICONTROL Import Templates]** le permite asignar un nombre de anunciante y plantilla antes de realizar la importación.
+  * **Importar plantillas de HTML5:** Importe plantillas de anuncios de HTML5 existentes cargándolas como archivos ZIP. El cuadro de diálogo [!UICONTROL Import Templates] le permite asignar un nombre de anunciante y plantilla antes de realizar la importación.
 
   * **Organizar plantillas:** Marque las plantillas como favoritas, aplique etiquetas y filtre por estado, formato u origen para mantener organizada la biblioteca de plantillas.
 
 * **Crear anuncios:**
 
-  * **Generar contenido de anuncio estándar mediante IA:** Use **[!UICONTROL Ad Variations Generator]** para generar conceptos y variaciones de anuncios a través de una interfaz de chat en lenguaje natural. El asistente de IA puede generar titulares, subtitulares, CTA, copias de cuerpo y variaciones de imagen de fondo, y puede crear nuevas plantillas de tamaño en la misma sesión. Se pueden activar hasta 10 conceptos por sesión.
+  * **Generar contenido de anuncio estándar mediante IA:** Use [!UICONTROL Ad Variations Generator] para generar conceptos y variaciones de anuncios a través de una interfaz de chat en lenguaje natural. El asistente de IA puede generar titulares, subtitulares, CTA, copias de cuerpo y variaciones de imagen de fondo, y puede crear nuevas plantillas de tamaño en la misma sesión. Se pueden activar hasta 10 conceptos por sesión.
+
+  * **Actuar en base a recomendaciones basadas en el rendimiento:** Para experiencias con recomendaciones de rendimiento, abra [!UICONTROL Ad Variations Generator] para [crear variaciones de elementos de visualización HTML5 flexibles y aptos basados en cambios sugeridos en elementos de anuncio](/help/creative/experiences/experience-performance-based-recommendations.md). Este flujo de trabajo tiene diferentes pasos que la generación de anuncios de forma libre.
 
   * **Cree elementos creativos dinámicos mediante fuentes:** Para las campañas de publicidad dinámica, conecte un catálogo de productos o de contenido para generar anuncios a escala y, a continuación, utilice el agente de IA para filtrar, previsualizar y comprobar la calidad de las combinaciones de anuncios generadas por catálogo.
 
@@ -63,7 +65,8 @@ ht-degree: 0%
 
 | Flujo de trabajo | Cuándo usar |
 | --- | --- |
-| [Generar anuncios estándar a partir de una plantilla](creative-studio-manage-standard-ads.md) | Seleccione una plantilla de visualización o de vídeo y utilice [!UICONTROL Ad Variations Generator] para crear variaciones de contenido generadas por IA. Es mejor cuando ya existe una plantilla y desea generar contenido asistido por IA. |
+| [Generar anuncios estándar a partir de una plantilla](creative-studio-manage-standard-ads.md) | Select crea una plantilla de visualización o vídeo y usa [!UICONTROL Ad Variations Generator] para crear variaciones de contenido generadas por IA. Es mejor cuando ya existe una plantilla y desea generar contenido asistido por IA. |
+| [Generar anuncios estándar a partir de recomendaciones basadas en el rendimiento](/help/creative/experiences/experience-performance-based-recommendations.md) | En [!UICONTROL Experiences], revise las sugerencias de la columna [!UICONTROL Recommendations] y, a continuación, genere variaciones de elementos creativos flexibles de HTML5 que cumplan los requisitos. Es ideal cuando desea actuar según los cambios sugeridos en elementos de publicidad basados en los datos de rendimiento. |
 | [Administrar elementos creativos dinámicos](creative-studio-manage-dynamic-ads.md) | Conecte un catálogo de productos o de contenido a una plantilla, asigne campos de catálogo a elementos de plantilla y, a continuación, utilice el agente de IA para previsualizar y realizar un control de calidad de todas las combinaciones de anuncios generadas. Ideal para campañas a gran escala basadas en catálogos. |
 | [Generar una plantilla a partir de texto](creative-studio-manage-templates.md#template-generate-from-text) | Describa una plantilla de anuncio en pantalla, seleccione opcionalmente un perfil de marca y una imagen y elija entre los resultados generados por IA. Es ideal cuando desea una plantilla nueva sin un diseño de anuncio existente. |
 | [Generar una plantilla a partir de una imagen](creative-studio-manage-templates.md#template-generate-from-image) | (Función de Beta) Convierta una imagen de anuncio en pantalla estática existente de una biblioteca de Creative en una plantilla editable, solicite cambios mediante lenguaje natural y edite y guarde la plantilla. Es ideal cuando desea utilizar un anuncio de imagen existente como diseño inicial. |

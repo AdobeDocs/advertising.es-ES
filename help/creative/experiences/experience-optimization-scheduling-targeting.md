@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # Personalice la optimización y programación creativas para una experiencia con segmentación del árbol de decisiones
@@ -44,7 +44,7 @@ Puede configurar estos ajustes directamente en el lienzo del editor controlado p
 
 * **[!UICONTROL Algorithmic]:** Muestra las variantes de anuncio más efectivas con mayor frecuencia, según un objetivo de optimización especificado, como la tasa de pulsaciones o un objetivo personalizado de Advertising DSP.
 
-* **[!UICONTROL Sequence] (editor controlado por IA) o [!UICONTROL Sequencing] (editor manual):** Muestra los paquetes creativos asociados en un orden especificado, con un número especificado de impresiones para cada paquete en la secuencia. De forma predeterminada, los paquetes se secuencian en el orden en que se agregaron a la experiencia. Los tamaños de anuncio ofrecidos están determinados por el inventario disponible. El paquete final puede servir indefinidamente (el predeterminado), o la secuencia puede volver al primer paquete.
+* **[!UICONTROL Sequence](editor controlado por IA) o [!UICONTROL Sequencing] (editor manual):** Muestra los paquetes creativos asociados en un orden especificado, con un número especificado de impresiones para cada paquete en la secuencia. De forma predeterminada, los paquetes se secuencian en el orden en que se agregaron a la experiencia. Los tamaños de anuncio ofrecidos están determinados por el inventario disponible. El paquete final puede servir indefinidamente (el predeterminado), o la secuencia puede volver al primer paquete.
 
   Por ejemplo, una secuencia podría servir variantes de anuncio del paquete 1 para tres impresiones, el paquete 2 para una impresión y el paquete 3 para dos impresiones, y luego repetir. Sin un bucle, el paquete 3 sigue funcionando indefinidamente.
 
@@ -62,11 +62,11 @@ Cuando se desactiva la programación creativa, la configuración de optimizació
 
 1. Deshabilitar **[!UICONTROL Schedule]**.
 
-1. Seleccione el tipo de rotación creativa y configure sus opciones:
+1. Select usa el tipo de rotación creativa y establece su configuración:
 
    * **[!UICONTROL Weighted]:** Escriba el peso relativo para cada fila del paquete. Las pesas deben sumar 100. Para distribuir los pesos equitativamente, haga clic en **[!UICONTROL Apply equal weight]**.
 
-   * **[!UICONTROL Algorithmic]:** Seleccione una opción **[!UICONTROL Optimization goals]**. Si elige un objetivo personalizado, seleccione la [meta personalizada de Advertising DSP](/help/dsp/optimization/custom-goal.md) existente en **[!UICONTROL Custom objective]**.
+   * **[!UICONTROL Algorithmic]:** Select una opción **[!UICONTROL Optimization goals]**. Si elige un objetivo personalizado, seleccione la [meta personalizada de Advertising DSP](/help/dsp/optimization/custom-goal.md) existente en **[!UICONTROL Custom objective]**.
 
    * **[!UICONTROL Sequence]:** Arrastre los paquetes al orden deseado e introduzca el número de impresiones para cada secuencia. Habilite **[!UICONTROL Keep in loop]** para repetir la secuencia o déjela deshabilitada para establecer las impresiones del último paquete en **[!UICONTROL Infinite]**.
 
@@ -90,7 +90,7 @@ Cuando se desactiva la programación creativa, la configuración de optimizació
 
 1. Deshabilitar **[!UICONTROL Schedule]**.
 
-1. Seleccione el tipo de rotación creativa para las variantes de anuncio en los paquetes asociados:
+1. Select define el tipo de rotación creativa para las variantes de anuncio en los paquetes asociados:
 
    * *[!UICONTROL Weighted]:* Escriba el peso de cada paquete como porcentaje. Para aplicar pesos iguales a todos los paquetes asociados, haga clic en (![Aplicar igual peso](/help/creative/assets/apply-equal-weight.png "Aplicar igual peso")). Los pesos de todos los paquetes seleccionados deben sumar 100.
 
@@ -120,19 +120,19 @@ Al utilizar la programación, debe programar paquetes a lo largo de la duración
 
 1. Abra la ficha **[!UICONTROL Creative optimisation]** y habilite **[!UICONTROL Schedule]**.
 
-1. Seleccione **[!UICONTROL Timezone]** para la programación.
+1. Select **[!UICONTROL Timezone]** para la programación.
 
 1. Para la primera programación:
 
-   1. Seleccione la casilla de verificación situada junto a cada paquete que desea incluir en la columna izquierda.
+   1. Select marca la casilla de verificación situada junto a cada paquete que se va a incluir en la columna izquierda.
 
    1. Especifique las fechas y horas de inicio y finalización.
 
-   1. Seleccione el tipo de rotación creativa y configure sus opciones:
+   1. Select usa el tipo de rotación creativa y establece su configuración:
 
       * **[!UICONTROL Weighted]:** Escriba el peso relativo para cada fila del paquete en la programación. Las pesas deben sumar 100. Para distribuir los pesos equitativamente, haga clic en **[!UICONTROL Apply equal weight]**.
 
-      * **[!UICONTROL Algorithmic]:** Seleccione una opción **[!UICONTROL Optimization goals]**. Si elige un objetivo personalizado, seleccione la [meta personalizada de Advertising DSP](/help/dsp/optimization/custom-goal.md) existente en **[!UICONTROL Custom objective]**.
+      * **[!UICONTROL Algorithmic]:** Select una opción **[!UICONTROL Optimization goals]**. Si elige un objetivo personalizado, seleccione la [meta personalizada de Advertising DSP](/help/dsp/optimization/custom-goal.md) existente en **[!UICONTROL Custom objective]**.
 
       * **[!UICONTROL Sequence]:** Arrastre los paquetes al orden deseado e introduzca el número de impresiones para cada secuencia. Habilite **[!UICONTROL Keep in loop]** para repetir la secuencia o déjela deshabilitada para establecer las impresiones del último paquete en **[!UICONTROL Infinite]**.
 
@@ -166,7 +166,7 @@ Al utilizar la programación, debe programar paquetes a lo largo de la duración
 
    1. Especifique la fecha de inicio y la hora de inicio, así como la fecha de finalización y la hora de finalización de la programación.
 
-   1. Seleccione el tipo de rotación creativa:
+   1. Select el tipo de rotación creativa:
 
       * *[!UICONTROL Weighted]:* Escriba el peso de cada paquete como porcentaje. Para aplicar pesos iguales a todos los paquetes de la programación, haga clic en (![Aplicar igual peso](/help/creative/assets/apply-equal-weight.png "Aplicar igual peso")). Los pesos de todos los paquetes seleccionados deben sumar 100.
 
@@ -188,7 +188,7 @@ Al utilizar la programación, debe programar paquetes a lo largo de la duración
 
    1. Especifique las fechas de inicio y finalización de la programación.
 
-   1. Seleccione el tipo de rotación creativa:
+   1. Select el tipo de rotación creativa:
 
       * *[!UICONTROL Weighted]:* Escriba el peso de cada paquete como porcentaje. Los pesos de todos los paquetes seleccionados deben sumar 100.
 
@@ -212,6 +212,7 @@ Los siguientes pasos se aplican a ambos editores.
 
 >[!MORELIKETHIS]
 >
+>* [Guardar y asignar anuncios generados a partir de recomendaciones](experience-performance-based-recommendations.md#save-targeted)
 >* [Asignar y cancelar la asignación de paquetes creativos a un nodo final en una experiencia](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [Personalizar las direcciones URL de seguimiento para los creativos](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [Ver el registro de cambios de una experiencia](/help/creative/experiences/experience-view-change-log.md)
