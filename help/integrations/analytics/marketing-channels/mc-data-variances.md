@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # Por qué los datos de canal pueden variar entre Adobe Advertising y [!DNL Marketing Channels]
 
 *Solo anunciantes con una integración Adobe Advertising-Adobe Analytics*
 
-Una pregunta común de los usuarios que están aprendiendo acerca de la integración de los conjuntos de datos de Adobe Advertising y [!DNL Marketing Channels] es &quot;¿Qué causa la variación en los datos entre el ID de AMO y [!DNL Marketing Channels]?&quot; O, a veces, &quot;¿Por qué se rompen los datos? Necesito que todas las métricas coincidan en todos los informes&quot;. Afortunadamente, las discrepancias no indican que los datos estén &quot;rotos&quot;, y las discrepancias son esperadas e incluso deseadas. Veamos por qué la integración se diseñó de esta manera.
+Se esperan diferencias entre los conjuntos de datos y no indican necesariamente un problema de datos.
 
 Los dos conjuntos de datos tienen diferentes casos de uso principales:
 
@@ -56,4 +56,4 @@ Para obtener más información sobre posibles variaciones de datos entre los dat
 >* [Aspectos básicos de [!DNL Analytics Marketing Channels]](mc-overview.md)
 >* [Uso de Adobe Advertising ID para crear [!DNL Marketing Channels] reglas de procesamiento](mc-ids.md)
 >* [Usando [!DNL Analytics Marketing Channels] con datos de Adobe Advertising](mc-ac-data.md)
->* [Vídeo: Usando [!DNL Marketing Channels] para los informes de Adobe Advertising](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html?lang=es)
+>* [Vídeo: Usando [!DNL Marketing Channels] para los informes de Adobe Advertising](https://experienceleague.adobe.com/docs/advertising-learn/tutorials/analytics/analytics-reporting-a4adc.html)
