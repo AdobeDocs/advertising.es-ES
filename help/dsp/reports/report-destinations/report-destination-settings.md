@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -32,16 +32,6 @@ Los detalles necesarios para los destinos de informe que no son de correo electr
 >[!NOTE]
 >
 > También puede enviar los informes personalizados a los destinatarios de correo electrónico, que no requieren un destino de informe guardado. Puede especificar destinatarios de correo electrónico, en lugar de destinos guardados, dentro de la configuración del informe.
-
-## [!UICONTROL S3]
-
-**[!UICONTROL Name]:** Un nombre que le ayudará a identificar el destino.
-
-**[!UICONTROL S3 Bucket URL]:** Ruta de acceso completa a la carpeta en el bloque [!DNL Amazon Simple Storage Service] (S3) en el que se ha cargado el informe. Ejemplo: `s3://dsp_account/reports`
-
-**[!UICONTROL Access Key ID]:** Identificador de clave de acceso al bloque ([!DNL Amazon S3]) (proporcionado por [!DNL Amazon]).
-
-**[!UICONTROL Secret Access Key]:** La clave de acceso secreta del contenedor ([!DNL Amazon S3]) (proporcionada por [!DNL Amazon]).
 
 ## [!UICONTROL FTP]
 
@@ -57,7 +47,7 @@ Los detalles necesarios para los destinos de informe que no son de correo electr
 
 **[!UICONTROL Path (Optional)]:** Ruta de acceso del servidor en el que se cargan los archivos.
 
-## [!UICONTROL SFTP]
+## [!UICONTROL FTP SSL]
 
 **[!UICONTROL Name]:** Un nombre que le ayudará a identificar el destino.
 
@@ -71,7 +61,17 @@ Los detalles necesarios para los destinos de informe que no son de correo electr
 
 **[!UICONTROL Path (Optional)]:** Ruta de acceso del servidor en el que se cargan los archivos.
 
-## [!UICONTROL FTP SSL]
+## [!UICONTROL S3]
+
+**[!UICONTROL Name]:** Un nombre que le ayudará a identificar el destino.
+
+**[!UICONTROL S3 Bucket URL]:** Ruta de acceso completa a la carpeta en el bloque [!DNL Amazon Simple Storage Service] (S3) en el que se ha cargado el informe. Ejemplo: `s3://dsp_account/reports`
+
+**[!UICONTROL Access Key ID]:** Identificador de clave de acceso al bloque ([!DNL Amazon S3]) (proporcionado por [!DNL Amazon]).
+
+**[!UICONTROL Secret Access Key]:** La clave de acceso secreta del contenedor ([!DNL Amazon S3]) (proporcionada por [!DNL Amazon]).
+
+## [!UICONTROL SFTP]
 
 **[!UICONTROL Name]:** Un nombre que le ayudará a identificar el destino.
 
