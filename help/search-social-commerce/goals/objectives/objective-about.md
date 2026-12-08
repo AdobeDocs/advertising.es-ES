@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: aadb992d932eb9229dc4f8bc6974413a4dfa8ff2
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 0%
@@ -67,7 +67,7 @@ Puede incluir cualquiera de los siguientes elementos en sus objetivos:
 
 * [Métricas rastreadas por el anunciante a partir de archivos de fuentes de conversión](/help/search-social-commerce/tracking/conversion-tracking-about.md).<!-- Search only, or might DSP-only clients also have these? -->
 
-* (Anunciantes con [!DNL Adobe Analytics for Advertising]) [Métricas de conversión y participación del sitio sincronizadas desde Adobe Analytics](/help/integrations/analytics/overview.md).
+* (Anunciantes con [!DNL Adobe Analytics for Advertising]) [Métricas de conversión y participación del sitio sincronizadas desde Adobe Analytics](/help/integrations/analytics/analytics-data-in-advertising.md).
 
   En Search, Social y Commerce, las siguientes [métricas de participación del sitio](/help/integrations/analytics/analytics-data-in-advertising.md) se incluyen automáticamente en los algoritmos de oferta de portafolios: `timespent_secs_1stvisit`, `timespent_secs_total`, `pageviews_1stvisit`, `pageviews_total` y `bounces`.
 
