@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # Configuración personalizada de informes
@@ -89,7 +89,7 @@ Esta sección determina las fechas en las que se ejecuta el informe. Para config
 
 Para aplicar uno o más filtros, haga lo siguiente:
 
-* Seleccione una dimensión, seleccione el operador (*es igual a* o *no es igual a*) y, a continuación, seleccione el valor aplicable. Por ejemplo, para devolver datos solo para anuncios de preroll, especifique &quot;[!UICONTROL Ad Type equals Preroll]&quot;.
+* Select una dimensión, seleccione el operador (*es igual a* o *no es igual a*) y, a continuación, seleccione el valor aplicable. Por ejemplo, para devolver datos solo para anuncios de preroll, especifique &quot;[!UICONTROL Ad Type equals Preroll]&quot;.
 * (Opcional) Añada criterios adicionales al filtro.
 * (Opcional) Añada filtros adicionales, cada uno con uno o más criterios.
 
@@ -97,9 +97,9 @@ Para aplicar uno o más filtros, haga lo siguiente:
 
 **[!UICONTROL Include data from Adobe Advertising SSC]:** ([!UICONTROL Path to Conversion], [!UICONTROL Path Length] y [!UICONTROL Time to Conversion] informes solamente) Incluye datos de clics en anuncios de búsqueda de campañas especificadas de Advertising Search, Social y Commerce. Al seleccionar esta opción:
 
-1. Seleccione la cuenta de Search, Social y Commerce con el filtro **Filtrar por[!UICONTROL SSC Account]**.
+1. Select usa la cuenta de Search, Social y Commerce con el filtro **Filtrar por[!UICONTROL SSC Account]**.
 
-1. Seleccione las campañas que usan el filtro **Filtrar por[!UICONTROL SSC Campaign]**.
+1. Select las campañas utilizando el filtro **Filtrar por[!UICONTROL SSC Campaign]**.
 
    Para seleccionar varias campañas, haga clic en **[!UICONTROL Add Criteria]** para la segunda campaña y las subsiguientes.
 
@@ -188,7 +188,7 @@ Consulte también &quot;[Cómo se calculan las reglas de atribución para Adobe 
 
 ## [!UICONTROL Add Report Destinations] sección
 
-**[!UICONTROL Destination Type]:** Dónde entregar los informes completados y las notificaciones de error. Una vez guardado el informe, no se puede cambiar el tipo de destino.
+**[!UICONTROL Destination Type]:** Dónde entregar los datos del informe completado. Los destinos de correo electrónico también pueden recibir notificaciones de error. Una vez guardado el informe, no se puede cambiar el tipo de destino.
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ Consulte también &quot;[Cómo se calculan las reglas de atribución para Adobe 
 
 * *[!UICONTROL None]:* Para no entregar ningún informe o notificación.
 
-* *[!UICONTROL S3]:* Para enviar el informe completado a una o más [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]) ubicaciones, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
-
-* *[!UICONTROL sFTP]:* Para enviar el informe completado a una o más ubicaciones SFTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
+* *[!UICONTROL Email]:* Para especificar las direcciones de correo electrónico a las que se enviarán los informes o notificaciones completados si el informe se cancela debido a errores.
 
 * *[!UICONTROL FTP]:* Para enviar el informe completado a una o varias ubicaciones de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL FTP SSL] (actualmente en Beta):* Para enviar el informe completado a una o más ubicaciones SSL de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
+* *[!UICONTROL FTP SSL](actualmente en Beta):* Para enviar el informe completado a una o más ubicaciones SSL de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL Email]:* Para especificar las direcciones de correo electrónico a las que se enviarán los informes o notificaciones completados si el informe se cancela debido a errores.
+* *[!UICONTROL Google Sheets]:* Para enviar datos de informe a una hoja de cálculo y hoja de cálculo especificadas en [!DNL Google Sheets]. Esta opción no se admite en [!UICONTROL Household Conversions] informes. Consulte la configuración de entrega [[!UICONTROL Google Sheets] ](#google-sheets-delivery) a continuación.
+
+* *[!UICONTROL S3]:* Para enviar el informe completado a una o más [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]) ubicaciones, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
+
+* *[!UICONTROL sFTP]:* Para enviar el informe completado a una o más ubicaciones SFTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
 **[!UICONTROL Email]:** (solo tipo de destino de correo electrónico) Para cada dirección, ingrese la dirección y haga clic en **+**.
 
@@ -221,6 +223,16 @@ Consulte también &quot;[Cómo se calculan las reglas de atribución para Adobe 
   1. En la configuración del informe, haga clic en **Actualizar nombres de destino.**
 
      El nuevo destino ya está disponible en la lista de destinos existentes y, opcionalmente, puede agregarlo al informe.
+
+**[!UICONTROL GCP Key]:** ([!UICONTROL Google Sheets] solo tipo de destino) El nombre de un destino de informe [!DNL Google Sheets] guardado que contiene las credenciales JSON de la cuenta de servicio. El destino debe pertenecer a la misma cuenta de DSP que el informe.
+
+* Para usar un destino existente, seleccione su nombre de **[!UICONTROL GCP Key]**.
+* Si no aparece un destino guardado, haga clic en **[!UICONTROL Refresh GCP Keys]**.
+* Para crear un destino, haga clic en **[!UICONTROL Add New GCP Key]** para abrir el formulario de destino en una nueva pestaña del explorador. Siga el procedimiento de &quot;[Crear un destino de informe](/help/dsp/reports/report-destinations/report-destination-create.md)&quot;. Cuando haya terminado, vuelva al informe y haga clic en **[!UICONTROL Refresh GCP Keys]** para que el destino esté disponible.
+
+**[!UICONTROL Spreadsheet ID]:** ([!UICONTROL Google Sheets] solo tipo de destino) El identificador de la hoja de cálculo de destino, que es el valor entre `/d/` y `/edit` en su dirección URL [!DNL Google Sheets]. Escriba únicamente el identificador, no la dirección URL completa ni el valor `gid` de la hoja de cálculo. El ID puede contener de 1 a 128 letras, dígitos, guiones o guiones bajos.
+
+**[!UICONTROL Sheet Name]:** ([!UICONTROL Google Sheets] solo tipo de destino) El nombre exacto de la ficha de hoja de cálculo existente que se va a actualizar. El nombre es obligatorio y puede contener hasta 100 caracteres.
 
 >[!MORELIKETHIS]
 >

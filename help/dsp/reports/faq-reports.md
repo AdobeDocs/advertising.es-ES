@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # Preguntas frecuentes sobre los informes personalizados
+
+## [!DNL Google Sheets] destinos conectados a [!DNL Google Data Studio]
+
+### ¿DSP se conecta directamente a [!DNL Google Data Studio]?
+
+No. DSP entrega datos de informe personalizados a [!DNL Google Sheets] mediante un destino de [!DNL Google Sheets]. Puede conectar la hoja de cálculo a [!DNL Google Data Studio] mediante su conector [!DNL Google Sheets] nativo. Consulte &quot;[Usar datos de informe personalizados en Google Data Studio](report-google-data-studio.md)&quot;.
+
+### ¿Un nuevo informe de DSP actualiza inmediatamente mi panel?
+
+La entrega de informes de DSP y la actualización de los datos de [!DNL Google Data Studio] son independientes. Compruebe los datos más recientes de la hoja de cálculo y la configuración de actualización del origen de datos en [!DNL Google Data Studio].
+
+### ¿Se pueden enriquecer los datos del informe con datos de otras fuentes?
+
+Sí. Utilice una hoja de cálculo específica para la entrega de DSP y mantenga los datos de enriquecimiento y las fórmulas en hojas de cálculo independientes. No configure informes diferentes para que escriban en la misma hoja de cálculo de entrega.
 
 ## Informes de conversión
 

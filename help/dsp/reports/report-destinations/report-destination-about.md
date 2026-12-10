@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # Acerca de los destinos de informe
@@ -31,8 +31,9 @@ Puede crear y administrar ubicaciones de entrega, denominadas *[!DNL report dest
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * SSL de FTP (en versión beta)
+* [!DNL Google Sheets]: el destino guardado contiene credenciales de cuenta de servicio. Cada informe especifica su hoja de cálculo de destino y su hoja de cálculo por separado, y el formulario del informe acepta un destino activo. Para usar los datos entregados en [!DNL Google Data Studio] paneles, consulte &quot;[Usar datos de informe personalizados en Google Data Studio](/help/dsp/reports/report-google-data-studio.md)&quot;.
+* SFTP
 
 >[!NOTE]
 >
