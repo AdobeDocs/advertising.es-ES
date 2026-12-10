@@ -200,9 +200,9 @@ Consulte también &quot;[Cómo se calculan las reglas de atribución para Adobe 
 
 * *[!UICONTROL FTP]:* Para enviar el informe completado a una o varias ubicaciones de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL FTP SSL](actualmente en Beta):* Para enviar el informe completado a una o más ubicaciones SSL de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
+* *[!UICONTROL FTP SSL] (actualmente en Beta):* Para enviar el informe completado a una o más ubicaciones SSL de FTP, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
-* *[!UICONTROL Google Sheets]:* Para enviar datos de informe a una hoja de cálculo y hoja de cálculo especificadas en [!DNL Google Sheets]. Esta opción no se admite en [!UICONTROL Household Conversions] informes. Consulte la configuración de entrega [[!UICONTROL Google Sheets] ](#google-sheets-delivery) a continuación.
+* *[!UICONTROL Google Sheets]:* Para enviar datos de informe a una hoja de cálculo y hoja de cálculo especificadas en [!DNL Google Sheets]. Esta opción no se admite en [!UICONTROL Household Conversions] informes. Consulte la configuración de entrega [[!UICONTROL Google Sheets] &#x200B;](#google-sheets-delivery) a continuación.
 
 * *[!UICONTROL S3]:* Para enviar el informe completado a una o más [!DNL Amazon Simple Storage Service] ([!DNL Amazon S3]) ubicaciones, que debe seleccionar en el campo **[!UICONTROL Destination Name]**.
 
