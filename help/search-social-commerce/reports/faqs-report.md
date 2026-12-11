@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # Preguntas frecuentes sobre los informes personalizados
@@ -73,7 +73,7 @@ Cuando la fila incluye datos para campañas de búsqueda con contenido habilitad
 +++
 
 +++Debido a cambios estacionales o de mercado, mis informes muestran datos atípicos. ¿Afecta esto a las ofertas una vez que cambian las condiciones?
-La capacidad de optimización crea diariamente sus modelos de ingresos para cada unidad de oferta para garantizar que identifique las tendencias y responda inmediatamente a ellas, y los modelos incorporan datos históricos a largo plazo para ayudar a predecir el rendimiento estacional. La configuración de semivida del modelo de ingresos del portafolio<!-- add link to glossary? --> también determina la magnitud de la ponderación de los datos de ingresos recientes. La práctica recomendada es reducir la semivida durante un período de rendimiento atípico, pero aumentarla después de ajustar el modelo de ingresos. Si tiene alguna pregunta sobre si es necesario ajustar la semivida, póngase en contacto con el equipo de cuenta de Adobe.
+La capacidad de optimización crea diariamente sus modelos de ingresos para cada unidad de oferta para garantizar que identifique las tendencias y responda inmediatamente a ellas, y los modelos incorporan datos históricos a largo plazo para ayudar a predecir el rendimiento estacional. La configuración de [semivida del modelo de ingresos](/help/search-social-commerce/glossary.md#q-r) del portafolio también determina hasta qué punto se ponderan los datos de ingresos recientes. La práctica recomendada es reducir la semivida durante un período de rendimiento atípico, pero aumentarla después de ajustar el modelo de ingresos. Si tiene alguna pregunta sobre si es necesario ajustar la semivida, póngase en contacto con el equipo de cuenta de Adobe.
 
 Si no desea que los datos del periodo afecten a las pujas futuras, puede optar por excluir esas fechas del modelo. Póngase en contacto con el equipo de su cuenta de Adobe para excluir las fechas.
 +++
@@ -140,7 +140,7 @@ Puede ver valores decimales en los siguientes casos:
 Las siguientes son razones comunes para la falta de datos sobre clics.
 
 | Causa | Detección/análisis | Resolución |
-|---|---|---|
+| --- | --- | --- |
 | Error en el proceso que recupera los datos de clics de la cuenta de publicidad. | No hay una forma sistemática de detectar este problema, pero es posible que observe que una campaña no muestra información de coste o clics aunque la cuenta de publicidad gastó dinero. | Póngase en contacto con el equipo de cuenta de Adobe.<br><br>Si faltan datos durante más de 24 horas, excluya esas fechas de las previsiones de costos hasta que se recuperen los datos. El equipo de cuenta de Adobe puede excluir las fechas. |
 | Un problema de facturación entre el anunciante y la red de anuncios impide que la cuenta de publicidad gaste. | No hay una forma sistemática de detectar este problema, pero puede observar que una campaña no muestra información sobre costos o clics. | Si sabe que una cuenta publicitaria no pudo gastar debido a un problema de facturación, excluya esas fechas de las previsiones de costes. El equipo de cuenta de Adobe puede excluir las fechas. |
 
@@ -188,7 +188,7 @@ Es posible que el informe no incluya métricas de conversión para las que se ha
 
 *Posible solución o solución alternativa:*
 
-1. Compruebe que se incluyen las columnas correctas en los informes o en las vistas de datos. Si no se pueden agregar las columnas correctas, usted o su equipo de cuenta de Adobe deben [poner las métricas de conversión a disposición de los informes](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Compruebe que se incluyen las columnas correctas en los informes o en las vistas de datos. Si no se pueden agregar las columnas correctas, usted o su equipo de cuenta de Adobe deben [poner las métricas de conversión a disposición de los informes](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Compruebe que las etiquetas de seguimiento de conversión correctas están implementadas en todas las páginas web aplicables. Si es necesario, pídale al equipo de su cuenta de Adobe que cree una transacción de prueba para cada etiqueta de seguimiento de conversión aplicable y que capture los detalles de la transacción, como `transactionid` y los detalles de la cookie (como `trackingid`, `clickid`, etc.).
 
@@ -216,7 +216,7 @@ Es posible que el informe no incluya métricas de conversión para las que se ha
 
 *Posible solución o solución alternativa:*
 
-1. Compruebe que se incluyen las columnas correctas en los informes o en las vistas de datos. Si no se pueden agregar las columnas correctas, usted o su equipo de cuenta de Adobe deben [poner las métricas de conversión a disposición de los informes](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md).
+1. Compruebe que se incluyen las columnas correctas en los informes o en las vistas de datos. Si no se pueden agregar las columnas correctas, usted o su equipo de cuenta de Adobe deben [poner las métricas de conversión a disposición de los informes](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md).
 
 1. Ejecute [!UICONTROL Portfolio Report]. Si está vacío, ejecute [!UICONTROL Campaign Report] y [!UICONTROL Search Engine Report] para ver si los ingresos aparecen en esos informes. Si es así, es posible que las campañas no se asignen al portafolio adecuado.
 
@@ -313,7 +313,7 @@ Consulte las posibles causas y soluciones para implementaciones de píxeles más
 +++
 
 +++Los datos de ingresos son diferentes de los datos de Adobe Analytics
-Ver [https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=es](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=es).<!-- change link URL to relative link -->
+Consulte &quot;[Variaciones de datos previstas entre [!DNL Analytics] y Adobe Advertising](/help/integrations/analytics/data-variances.md)&quot;.
 +++
 
 ## Informes específicos
@@ -347,17 +347,17 @@ Cuando genera ambos informes por portafolio, los datos son diferentes si genera 
 +++La salida del informe incluye una combinación de intervalos de fechas.
 Puede ver diferentes intervalos de fechas si la fuente agrega datos con cualquier nivel de agregación de datos distinto de &quot;[!UICONTROL Daily]&quot;.
 
-Para resolver el problema, actualice la fuente de la hoja de cálculo para incluir los datos agregados diariamente. Esta tarea incluye actualizar la plantilla del informe, generar un informe con la plantilla, crear una plantilla [!DNL Microsoft Excel] personalizada con el informe y, a continuación, actualizar la configuración de la fuente para incluir la nueva plantilla de Excel. Para obtener más información, consulte &quot;[Editar la configuración de la fuente de informes de la hoja de cálculo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver el problema, actualice la fuente de la hoja de cálculo para incluir los datos agregados diariamente. Esta tarea incluye actualizar la plantilla del informe, generar un informe con la plantilla, crear una plantilla [!DNL Microsoft Excel] personalizada con el informe y, a continuación, actualizar la configuración de la fuente para incluir la nueva plantilla de Excel. Para obtener más información, consulte &quot;[Administrar fuentes de informes de hojas de cálculo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++
 
 +++Una fuente de hoja de cálculo provoca un error interno.
 Este error puede ocurrir si cambia las columnas en la plantilla de informe pero no actualiza la plantilla [!DNL Microsoft Excel] en consecuencia.
 
-Para resolver el problema, actualice la fuente de la hoja de cálculo para incluir las columnas nuevas. Esta tarea incluye actualizar la plantilla del informe, generar un informe con la plantilla, crear una plantilla [!DNL Excel] personalizada con el informe y, a continuación, actualizar la configuración de la fuente para incluir la nueva plantilla de Excel. Para obtener más información, consulte &quot;[Editar la configuración de la fuente de informes de la hoja de cálculo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver el problema, actualice la fuente de la hoja de cálculo para incluir las columnas nuevas. Esta tarea incluye actualizar la plantilla del informe, generar un informe con la plantilla, crear una plantilla [!DNL Excel] personalizada con el informe y, a continuación, actualizar la configuración de la fuente para incluir la nueva plantilla de Excel. Para obtener más información, consulte &quot;[Administrar fuentes de informes de hojas de cálculo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++
 
 +++Cuando intento abrir una fuente de hoja de cálculo en [!DNL Excel], [!DNL Excel] informa de un error de &quot;contenido ilegible&quot; y se eliminan los datos del contenido recuperado.
 Cuando la plantilla [!DNL Microsoft Excel] no ordena los datos por fecha de inicio en orden ascendente, la fuente de la hoja de cálculo puede incluir filas en blanco. En particular, [!DNL Excel] informa del error &quot;Excel encontró contenido ilegible en &#39;&lt;*nombre del informe*>.xlsx.&#39; ¿Desea recuperar el contenido del libro? Si confía en el origen de este libro, haga clic en sí.&quot; Si hace clic en &quot;Sí&quot;, recibe el siguiente mensaje: &quot;Registros eliminados: Información de celda de la parte /xl/worksheets/sheet1.xml&quot; y la fuente de la hoja de cálculo incluye filas en blanco.
 
-Para resolver el problema, edite la plantilla [!DNL Excel] asociada con la fuente para ordenar los datos por [!DNL Start date in Ascending (Oldest to Newest) order] y, a continuación, cargue la plantilla actualizada a través de la configuración de la fuente de la hoja de cálculo. Para obtener más información, consulte &quot;[Editar fuentes de informes de hoja de cálculo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;.
+Para resolver el problema, edite la plantilla [!DNL Excel] asociada con la fuente para ordenar los datos por [!DNL Start date in Ascending (Oldest to Newest) order] y, a continuación, cargue la plantilla actualizada a través de la configuración de la fuente de la hoja de cálculo. Para obtener más información, consulte &quot;[Administrar fuentes de informes de hojas de cálculo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)&quot;.
 +++

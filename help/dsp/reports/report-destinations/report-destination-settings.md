@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # Configuración de destino del informe
@@ -60,6 +60,24 @@ Los detalles necesarios para los destinos de informe que no son de correo electr
 **[!UICONTROL Password]:** Contraseña para iniciar sesión en el servidor.
 
 **[!UICONTROL Path (Optional)]:** Ruta de acceso del servidor en el que se cargan los archivos.
+
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]:** Un nombre que le ayudará a identificar el destino.
+
+**[!UICONTROL GCP Key (JSON content)]:** El contenido completo de la clave JSON para la cuenta de servicio [!DNL Google Cloud] utilizada para la entrega de informes, no un nombre de archivo o una ruta de acceso. La clave debe ser una clave de cuenta de servicio válida que [!DNL Google] acepte. Al guardar el destino, DSP valida la clave con [!DNL Google], pero no comprueba el acceso a la hoja de cálculo u hoja de cálculo de destino del informe.
+
+Expanda **[!UICONTROL How to create a GCP key]** para obtener instrucciones que permitan habilitar [!DNL Google Sheets API], crear una cuenta de servicio, descargar su clave JSON y compartir la hoja de cálculo con la cuenta de servicio como *[!UICONTROL Editor]*.
+
+Comparta cada hoja de cálculo de destino con la dirección de correo electrónico de la cuenta de servicio, que es el valor `client_email` de la clave JSON, y conceda permiso para editarla. Si reemplaza la clave por credenciales para una cuenta de servicio diferente, conceda a la nueva cuenta de servicio acceso a todas las hojas de cálculo utilizadas por los informes vinculados.
+
+Si se rechaza la clave, compruebe que el contenido JSON esté completo y pregunte al administrador de [!DNL Google Cloud] si la clave se ha deshabilitado, eliminado o revocado. Si se agota el tiempo de espera de la verificación de [!DNL Google] o no está disponible, intente guardar de nuevo.
+
+>[!IMPORTANT]
+>
+>La clave JSON contiene credenciales privadas. No lo incluya en informes, hojas de cálculo o capturas de pantalla.
+
+El destino solo almacena las credenciales. Especifique la hoja de cálculo de destino y la hoja de cálculo en [configuración del informe](/help/dsp/reports/report-settings.md#google-sheets-delivery). Para obtener el flujo de trabajo completo para el uso de los datos entregados en los paneles de [!DNL Google Data Studio], consulte &quot;[Usar datos de informe personalizados en Google Data Studio](/help/dsp/reports/report-google-data-studio.md)&quot;.
 
 ## [!UICONTROL S3]
 
