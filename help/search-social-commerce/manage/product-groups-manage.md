@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ Los grupos de productos se configuran en el nivel de grupo de anuncios para dete
 
 Cuando el mismo producto se incluye en más de una campaña, la red de anuncios utiliza primero la prioridad de campaña para determinar qué campaña (y oferta asociada) es elegible para la subasta de anuncio. Cuando todas las campañas tienen la misma prioridad, es elegible la campaña con la oferta más alta.
 
-Para obtener más información sobre [!DNL Google] campañas de compras y anuncios, consulte &quot;[Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)&quot; y la [documentación de Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Para obtener más información acerca de [!DNL Microsoft] campañas de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)&quot; y la [[!DNL Microsoft Advertising] documentación](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
+Para obtener más información sobre [!DNL Google] campañas de compras y anuncios, consulte &quot;[Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)&quot; y la [documentación de Google Ads](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1). Para obtener más información acerca de [!DNL Microsoft] campañas de compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)&quot; y la [[!DNL Microsoft Advertising] documentación](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500).
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ Para poder crear grupos de productos con atributos específicos, primero debe cr
 
 >[!TIP]
 >
->Para crear muchos componentes de cuenta a la vez, use [hojas de edición masiva de campañas](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md).
+>Para crear muchos componentes de cuenta a la vez, use [hojas de edición masiva de campañas](/help/search-social-commerce/set-up/bulksheets/about.md).
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
 1. En la barra de herramientas situada encima de la tabla de datos, haga clic en **[!UICONTROL Create Product Group]**.
 
-1. Seleccione la red de anuncios, la cuenta, la campaña y el grupo de anuncios y haga clic en **[!UICONTROL Continue]**.
+1. Select la red de anuncios, la cuenta, la campaña y el grupo de anuncios y luego haga clic en **[!UICONTROL Continue]**.
 
 1. Especifique la [configuración del grupo de productos Google Ads](#google-ads-product-group-settings) o la [configuración del grupo de productos Microsoft Advertising](#microsoft-advertising-product-group-settings).
 
@@ -189,11 +189,11 @@ Puede eliminar cualquier grupo de productos (excepto el grupo &quot;Todo lo dem�
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Seleccione la casilla de verificación situada junto a cada grupo de productos al que va a asignar una única restricción.
+1. Select activa la casilla de verificación situada junto a cada grupo de productos al que se va a asignar una única restricción.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Seleccione la restricción.
+1. Select la restricción.
 
 1. Haga clic en **[!UICONTROL Assign Now]**.
 
@@ -201,7 +201,7 @@ Puede eliminar cualquier grupo de productos (excepto el grupo &quot;Todo lo dem�
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Seleccione la casilla de verificación situada junto a cada grupo de productos del que anulará la asignación de restricciones.
+1. Select activa la casilla de verificación situada junto a cada grupo de productos del que se anularán las restricciones de asignación.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -215,9 +215,9 @@ Puede eliminar cualquier grupo de productos (excepto el grupo &quot;Todo lo dem�
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Seleccione la casilla de verificación situada junto a cada grupo de productos al que desea asignar un valor de etiqueta.
+1. Select marca la casilla de verificación situada junto a cada grupo de productos al que se asigna un valor de etiqueta.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -247,13 +247,13 @@ Al eliminar un valor de clasificación, se elimina la asociación con el compone
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Product Groups]**.
 
-1. Seleccione la casilla de verificación situada junto a cada grupo de productos del que va a quitar un valor de etiqueta.
+1. Select activa la casilla de verificación situada junto a cada grupo de productos del que se va a quitar un valor de etiqueta.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
-1. Seleccione la casilla de verificación situada junto a cada valor de clasificación que desee eliminar de las entidades seleccionadas.
+1. Select marca la casilla de verificación situada junto a cada valor de clasificación que se va a eliminar de las entidades seleccionadas.
 
    Para seleccionar todos los valores asignados, haga clic en **[!UICONTROL Select All]**. Para anular la selección de todos los valores asignados, haga clic en **[!UICONTROL Deselect All]**.
 
@@ -351,6 +351,6 @@ Esta plantilla anula las plantillas de los niveles superiores y se utiliza sólo
 
 >[!MORELIKETHIS]
 >
->* [Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [El [!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

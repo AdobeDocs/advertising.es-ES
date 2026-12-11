@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Guía de Advertising Search, Social, &amp; Commerce {#search-social-commerce}
@@ -27,10 +27,10 @@ ht-degree: 2%
   + [Inventario admitido](/help/search-social-commerce/introduction/supported-inventory.md)
   + Integración con Adobe CX Enterprise {#integrations}
     + [Integración con soluciones y servicios de Adobe CX Enterprise](/help/search-social-commerce/introduction/integrations.md)
-    + [Adobe [!DNL Analytics for Advertising] (vínculo)](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=es){target="_blank"}
-    + [Integración con Adobe Audience Manager (vínculo)](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html?lang=es){target="_blank"}
-  + [Compatibilidad con la privacidad del consumidor (vínculo)](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=es){target="_blank"}
-  + [Políticas y directrices (vínculo)](https://experienceleague.adobe.com/es/docs/advertising/policies/ad-requirements-policy){target="_blank"}
+    + [Adobe [!DNL Analytics for Advertising] (vínculo)](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html){target="_blank"}
+    + [Integración con Adobe Audience Manager (vínculo)](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html){target="_blank"}
+  + [Compatibilidad con la privacidad del consumidor (vínculo)](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [Políticas y directrices (vínculo)](https://experienceleague.adobe.com/en/docs/advertising/policies/ad-requirements-policy){target="_blank"}
 + Primeros pasos {#getting-started}
   + [Resumen de implementación](/help/search-social-commerce/getting-started/implemention-overview.md)
   + [Configuración de cuentas y campañas de red de anuncios](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising] configuración de palabras clave](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex] configuración de palabras clave](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [Administrar grupos de productos de compras](/help/search-social-commerce/manage/product-groups-manage.md)
+  + Implementación de campañas, anuncios y conversiones con flujos de trabajo únicos {#special-workflows}
+    + [Implementar  [!DNL Google Ads] conversiones mejoradas para clientes potenciales](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [Implementar  [!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [Implementar  [!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [Implementar  [!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [Implementar  [!DNL Microsoft Advertising] conversiones mejoradas para conversiones sin conexión](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [Implementar  [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + Informes {#reports}
   + [Datos de Advertising](/help/search-social-commerce/reports/insights.md)
   + Informes programados {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [Configuración del informe de precisión de modelo](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [Administrar plantillas de informe](/help/search-social-commerce/reports/report-templates-manage.md)
     + [Acceso FTP a informes](/help/search-social-commerce/reports/ftp-reports.md)
-    + [Cálculo de las reglas de atribución](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [Preguntas frecuentes sobre informes personalizados](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [Cálculo de las reglas de atribución](/help/search-social-commerce/reports/attribution-rules.md)
+    + [Preguntas frecuentes sobre informes personalizados](/help/search-social-commerce/reports/faqs-report.md)
   + [Administrar fuentes de informes de hoja de cálculo](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [Ver registros de historial de cambios](/help/search-social-commerce/reports/history-logs.md)
 + Plan {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [Administrar extensiones de vínculos de sitios compartidos](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [Administrar  [!DNL Google Ads] extensiones de llamadas compartidas](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [Administración de asociaciones de extensiones de publicidad](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [Administrar cuentas de centros de comerciantes](/help/search-social-commerce/library/merchant-account-manage.md)
 + Seguimiento {#tracking}
   + [Acerca del seguimiento](/help/search-social-commerce/tracking/tracking-about.md)
   + Seguimiento de clics {#click-tracking}
@@ -292,7 +300,7 @@ ht-degree: 2%
         + [Formatos de rastreo de clics para  [!DNL Yahoo DSP]](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
         + [Formatos de rastreo de clics para  [!DNL Yandex]](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
       + [Parámetros de seguimiento opcionales para URL de seguimiento de clics](/help/search-social-commerce/tracking/click-tracking-urls-optional-parameters.md)
-    + [Cookies de Adobe Advertising (vínculo)](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html?lang=es){target="_blank"}
+    + [Cookies de Adobe Advertising (vínculo)](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html){target="_blank"}
     + [El parámetro de seguimiento de ID de AMO (s_kwcid)](/help/search-social-commerce/tracking/amo-id-tracking-parameter.md)
   + Seguimiento de conversión {#conversion-tracking}
     + [Opciones de seguimiento de conversión](/help/search-social-commerce/tracking/conversion-tracking-about.md)
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [[!DNL Microsoft Advertising] datos de conversión en Search, Social y Commerce](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Seguimiento de conversión de Adobe Advertising {#advertising-conversion-tracking}
       + [Acerca de las etiquetas de seguimiento de conversión de Adobe Advertising](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [Generar e implementar una etiqueta de conversión de Adobe Advertising](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [Formato de las etiquetas de seguimiento de conversión de JavaScript versión 3](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [Formato de las etiquetas de seguimiento de conversión de JavaScript versión 2](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [Formato de las etiquetas de seguimiento de conversión de imagen](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [Publicar datos de campaña generados a partir de fuentes en redes de publicidad](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [Detener un trabajo de registro para los datos de fuente de inventario](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [Estados de los datos generados a partir de las fuentes](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + Implementación de campañas, anuncios y conversiones con flujos de trabajo únicos{#special-workflows}
-        + [Implementar  [!DNL Google Ads] conversiones mejoradas para clientes potenciales](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [Implementar  [!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [Implementar  [!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [Implementar  [!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [Implementar  [!DNL Microsoft Advertising] conversiones mejoradas para conversiones sin conexión](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [Implementar  [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [Sincronizar manualmente datos de red de anuncios](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [Asignación de campañas a un portafolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [Eliminación de campañas de un portafolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [Eliminar fuentes de informes de hoja de cálculo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [Configuración de fuente de informe de hoja de cálculo](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [Acceso FTP a informes](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [Cálculo de las reglas de atribución](/help/search-social-commerce/reports/attribution-rules.md)
-      + [Preguntas frecuentes sobre informes personalizados](/help/search-social-commerce/reports/faqs-report.md)
     + Notificaciones {#notifications}
       + [Acerca de las notificaciones](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [Ver las notificaciones](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)
@@ -612,9 +610,9 @@ ht-degree: 2%
     + [Sincronizar  [!DNL Adobe] audiencias](/help/search-social-commerce/legacy-ui/admin/sync-adobe-audiences.md)
     + Configuración de fuentes de datos {#data-sources}
       + [Acerca de la sincronización de  [!DNL Google Analytics] métricas de conversión](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)
-      + [Requisitos previos para configurar un origen de datos  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
+      + [Requisitos previos para configurar un origen de datos  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-prerequisites.md)
       + [Configurar una  [!DNL Google Analytics] vista como fuente de datos](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-configure.md)
-      + [Editar una fuente de datos  [!DNL Google Analytics] &#x200B;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
+      + [Editar una fuente de datos  [!DNL Google Analytics] ](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)
       + [Pausar la sincronización de un origen de datos](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-pause.md)
       + [Volver a autenticar un origen de datos  [!DNL Google Analytics] s](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)
       + [[!DNL Google Analytics] configuración de origen de datos](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-settings.md)

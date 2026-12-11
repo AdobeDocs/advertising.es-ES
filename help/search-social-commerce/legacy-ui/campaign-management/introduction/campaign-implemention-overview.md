@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Esta página incluye información sobre todos los tipos de cuenta, incluido cóm
 
       * (Solo cuentas de Baidu, Google Ads, [!DNL LY Ads], Microsoft Advertising y Yandex) Introduzca datos de componentes individuales directamente en la interfaz. Para la mayoría de las campañas y tipos de publicidad, puede crear datos en los niveles de campaña, grupo de publicidad y palabra clave, ubicación y nivel de publicidad individuales.
 
-      Sin embargo, algunos tipos de campañas y anuncios requieren flujos de trabajo únicos. Vea las instrucciones para configurar [[!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md) y [[!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md).
+      Sin embargo, algunos tipos de campañas y anuncios requieren flujos de trabajo únicos. Vea las instrucciones para configurar [[!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md) y [[!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md).
 
    1. ([!DNL Naver] solo cuentas de solo seguimiento) Cargue [archivos de hojas de edición masiva](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) con datos para replicar las campañas, los grupos de anuncios y las palabras clave existentes en Search, Social y Commerce sin publicarlos en [!DNL Naver].
 
@@ -75,13 +75,13 @@ Esta página incluye información sobre todos los tipos de cuenta, incluido cóm
 
    1. Configure el seguimiento de conversiones. Según la implementación, esto puede implicar la adición de etiquetas de seguimiento de conversión a las páginas web del anunciante o la configuración de una entrega diaria de fuentes para los datos de conversión que el anunciante haya recopilado por separado.
 
-      Si usa el servicio de seguimiento de conversiones de Adobe Advertising, puede [generar etiquetas de seguimiento de conversiones](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) en Search, Social y Commerce o usar [etiquetas de Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=es) (anteriormente conocido como Adobe Experience Platform Launch).
+      Si usa el servicio de seguimiento de conversiones de Adobe Advertising, puede [generar etiquetas de seguimiento de conversiones](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md) en Search, Social y Commerce o usar [etiquetas de Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html) (anteriormente conocido como Adobe Experience Platform Launch).
 
    1. Valide los datos de los que se realiza un seguimiento.
 
    Para obtener más información sobre la configuración del seguimiento, consulte el capítulo sobre seguimiento.
 
-1. (Anunciantes con Adobe Analytics) [Integre Adobe Advertising y Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=es) para que puedan intercambiar datos.
+1. (Anunciantes con Adobe Analytics) [Integre Adobe Advertising y Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html) para que puedan intercambiar datos.
 
 1. (Para permitir que Search, Social y Commerce optimicen ofertas, presupuestos de campaña o objetivos de estrategia de oferta de campaña; [solo tipos de campaña admitidos](/help/search-social-commerce/introduction/supported-inventory.md)) [Asigne la campaña a un portafolio](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md).
 
