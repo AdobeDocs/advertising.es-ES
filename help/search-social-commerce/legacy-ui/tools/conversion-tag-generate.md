@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ Cree una etiqueta de conversión independiente para cada conjunto de métricas q
 
 >[!NOTE]
 >
->Cada métrica de la nueva etiqueta de conversión se muestra automáticamente en [!UICONTROL Admin] > [!UICONTROL Conversions], aunque no esté implementada o las páginas web en las que se encuentra no hayan recibido ningún clic. Este comportamiento es diferente al comportamiento de las métricas en las etiquetas creadas manualmente o en cualquier otra parte, que no aparecen en [!UICONTROL Admin] > [!UICONTROL Conversions] hasta que una de las páginas web en las que se encuentra ha recibido un clic. Sin embargo, en todos los casos, cada métrica se excluye inicialmente de los objetivos del portafolio, los informes y las vistas hasta que las ponga a disposición explícitamente. Antes de agregar métricas a los objetivos del portafolio, considere primero la posibilidad de que estén disponibles y de agregarlas a los informes para verificar cuándo reciben clics.
+>Cada métrica de la nueva etiqueta de conversión se muestra automáticamente en [!UICONTROL Goals] > [!UICONTROL Conversions], aunque no esté implementada o las páginas web en las que se encuentra no hayan recibido ningún clic. Este comportamiento es diferente al comportamiento de las métricas en las etiquetas creadas manualmente o en cualquier otra parte, que no aparecen en [!UICONTROL Admin] > [!UICONTROL Conversions] hasta que una de las páginas web en las que se encuentra ha recibido un clic. Sin embargo, en todos los casos, cada métrica se excluye inicialmente de los objetivos del portafolio, los informes y las vistas hasta que las ponga a disposición explícitamente. Antes de agregar métricas a los objetivos del portafolio, considere primero la posibilidad de que estén disponibles y de agregarlas a los informes para verificar cuándo reciben clics.
 
 ### Configuración de etiquetas de conversión Adobe Advertising {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ Se requieren las siguientes tareas para configurar las etiquetas de seguimiento 
 
    1. En la sección Configuración de eventos:
 
-      1. Seleccione los siguientes valores:
+      1. Select tiene los siguientes valores:
 
          **Extensión:** `Core`
 

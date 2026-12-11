@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Esta página incluye información sobre todos los tipos de cuenta, incluido cóm
 
       * (Solo cuentas de Baidu, Google Ads, [!DNL LY Ads], Microsoft Advertising y Yandex) Introduzca datos de componentes individuales directamente en la interfaz. Para la mayoría de las campañas y tipos de publicidad, puede crear datos en los niveles de campaña, grupo de publicidad y palabra clave, ubicación y nivel de publicidad individuales.
 
-      Sin embargo, algunos tipos de campañas y anuncios requieren flujos de trabajo únicos. Vea las instrucciones para configurar [[!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md) y [[!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md).
+      Sin embargo, algunos tipos de campañas y anuncios requieren flujos de trabajo únicos. Vea las instrucciones para configurar [[!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md), [[!DNL Google Ads] anuncios dinámicos de búsqueda](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md), [[!DNL Google Ads] campañas de rendimiento máximo](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md) y [[!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md).
 
    1. ([!DNL Naver] solo cuentas de solo seguimiento) Cargue [archivos de hojas de edición masiva](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md) con datos para replicar las campañas, los grupos de anuncios y las palabras clave existentes en Search, Social y Commerce sin publicarlos en [!DNL Naver].
 

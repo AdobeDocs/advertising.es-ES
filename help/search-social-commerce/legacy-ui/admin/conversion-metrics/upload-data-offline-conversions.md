@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 0%
@@ -34,7 +34,7 @@ Puede cargar los datos de conversión sin conexión de origen, incluidas las dir
 
 1. En el menú principal, haga clic en **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]** y luego haga clic en la ficha **[!UICONTROL Upload]**.
 
-1. Seleccione la red de publicidad y, a continuación, la cuenta.
+1. Select la red de anuncios y, a continuación, la cuenta.
 
 1. (Opcional) Para descargar una plantilla con todos los [campos de datos necesarios](#enhanced-conversions-leads-data) en formato [!DNL Microsoft Excel], haga clic en **[!UICONTROL View Template]** y, a continuación, descargue el archivo según el procedimiento normal del explorador.
 
@@ -78,7 +78,7 @@ Para obtener más instrucciones para aplicar formato y aplicar hash a los datos,
 
 >[!MORELIKETHIS]
 >
->* [Implementar [!DNL Google Ads] conversiones mejoradas para posibles clientes](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
->* [Implementar [!DNL Microsoft Advertising] conversiones sin conexión mejoradas](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [Implementar [!DNL Google Ads] conversiones mejoradas para posibles clientes](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+>* [Implementar [!DNL Microsoft Advertising] conversiones sin conexión mejoradas](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [Crear una acción de conversión para una  [!DNL Google Ads] conversión mejorada para posibles clientes](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [Cargar métricas de conversión de búsqueda, medios sociales y seguimiento de Commerce a [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fc59d590863f0014c5d0466019f1d7f787b23744
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '381'
 ht-degree: 0%
@@ -43,7 +43,7 @@ Adobe Advertising DSP (DSP) mejora las estrategias de medios de los anunciantes 
 
 * [**Premiere conectó la experiencia de TV con [!DNL Roku]**](/help/dsp/inventory/roku-inventory.md): [!DNL Roku] y DSP tienen una relación única que le permite activar los datos de origen y de terceros en el inventario de [!DNL Roku] para llegar de manera eficiente a las audiencias en la pantalla grande y a escala. Al aprovechar la única plataforma con la capacidad de sincronizarse con los ID de [!DNL Roku], los especialistas en marketing pueden aprovechar la segmentación 1:1 determinística con precisión y precisión, así como acceder al inventario [!DNL Roku] y a las perspectivas de medición únicas.
 
-* [**Funciones asistidas por IA**](/help/dsp/introduction/features/ai-agents.md): DSP proporciona agentes asistidos por IA, incluido un asistente de IA unificado para ayudarle a crear audiencias reutilizables, generar informes, solucionar problemas de rendimiento y encontrar instrucciones de uso del producto y prácticas recomendadas.
+* [**Funciones asistidas por IA**](/help/dsp/ai-assistant/ai-assistant-about.md): DSP proporciona agentes asistidos por IA, incluido un asistente de IA unificado para ayudarle a crear audiencias reutilizables, generar informes, solucionar problemas de rendimiento y encontrar instrucciones de uso del producto y prácticas recomendadas.
 
 >[!MORELIKETHIS]
 >

@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # Implementar [!DNL Microsoft Advertising] conversiones mejoradas para conversiones sin conexión
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 En Buscar, Social y Commerce, puede:
 
-* Vea sus conversiones mejoradas existentes para conversiones sin conexión.
+* [Vea sus conversiones mejoradas existentes para conversiones sin conexión](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) en [!UICONTROL Goals] > [!UICONTROL Conversions] en la ficha [!UICONTROL Other Networks].
 
   Search, Social y Commerce sincronizan sus conversiones mejoradas existentes diariamente a las 05:00 en el huso horario del anunciante.
 
@@ -48,7 +48,7 @@ Para utilizar esta función, complete los siguientes pasos.
 
 1. [Configurar un objetivo de conversión mejorado en [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178).
 
-1. Siempre que sea necesario, cargue datos de origen, incluidas direcciones de correo electrónico con hash o números de teléfono, para atribuirlos a la conversión de una cuenta especificada. Puede completar este paso en [Search, Social y Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) o en [!DNL Microsoft Advertising].
+1. Siempre que sea necesario, cargue datos de origen, incluidas direcciones de correo electrónico con hash o números de teléfono, para atribuirlos a la conversión de una cuenta especificada. Puede completar este paso en [Search, Social y Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) o en [!DNL Microsoft Advertising].
 
    * En Search, Social y Commerce, puede descargar una plantilla en formato [!DNL Microsoft Excel], escribir los datos de conversión y guardar el archivo localmente y, a continuación, cargar el archivo editado.
 
@@ -58,4 +58,4 @@ Para utilizar esta función, complete los siguientes pasos.
 
 >[!MORELIKETHIS]
 >
->* [Cargar datos de conversión sin conexión para conversiones mejoradas](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Cargar datos de conversión sin conexión para conversiones mejoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

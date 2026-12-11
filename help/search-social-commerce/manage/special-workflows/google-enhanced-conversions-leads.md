@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '416'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 # Implementar [!DNL Google Ads] conversiones mejoradas para posibles clientes
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 En Buscar, Social y Commerce, puede:
 
-* Ver las conversiones mejoradas existentes para posibles clientes.<!-- Where is this? -->
+* [Vea sus conversiones mejoradas existentes para posibles clientes](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md) en [!UICONTROL Goals] > [!UICONTROL Conversions] en la ficha [!UICONTROL Other Networks].
 
   Search, Social y Commerce sincronizan sus conversiones mejoradas existentes para posibles clientes diariamente a las 05:00 en el huso horario del anunciante.
 
@@ -52,19 +52,19 @@ Para utilizar esta función, complete los siguientes pasos. Los pasos para crear
 
    1. Abra la configuración de conversión de la cuenta.
 
-   1. Seleccione la opción para mejorar las conversiones de los posibles clientes y aceptar los términos de servicio.
+   1. Select ofrece la opción de mejorar las conversiones para los posibles clientes y aceptar los términos de servicio.
 
-   1. Seleccione si desea usar una etiqueta [!DNL Google] o [!DNL Google Tag Manager] para crear la etiqueta de conversión.
+   1. Select especifica si se debe usar una etiqueta [!DNL Google] o [!DNL Google Tag Manager] para crear la etiqueta de conversión.
 
 1. Configure e implemente una etiqueta para realizar el seguimiento de la acción de conversión.
 
    Para obtener instrucciones, consulte la ayuda de [!DNL Google Ads] para crear etiquetas para las conversiones mejoradas de posibles clientes [mediante una [!DNL Google] etiqueta](https://support.google.com/google-ads/answer/11021502) o [mediante [!DNL Google Tag Manager]](https://support.google.com/google-ads/answer/11347292).
 
-1. Cree una acción de conversión para la conversión mejorada de posibles clientes en [Search, Social y Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md) o en [Google Ads](https://support.google.com/google-ads/answer/12216226).
+1. Cree una acción de conversión para la conversión mejorada de posibles clientes en [Search, Social y Commerce](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md) o en [Google Ads](https://support.google.com/google-ads/answer/12216226).
 
-   Si crea la acción de conversión en Search, Social y Commerce, especifique el **Tipo de conversión** como *Importar conversión* o *Importar.*
+   Si crea la acción de conversión en Buscar, Social y Commerce, seleccione **[!UICONTROL Create Conversion]** como **[!UICONTROL Setup Method]** y **[!UICONTROL Import conversion]** como **[!UICONTROL Type of conversions]**. Puede crear acciones de conversión para cuentas individuales de [!DNL Google Ads], no a nivel de cuenta de administrador.
 
-1. Siempre que sea necesario, cargue datos de origen, incluidas direcciones de correo electrónico con hash o números de teléfono, para atribuirlos a la conversión de una cuenta especificada. Puede completar este paso desde [Search, Social y Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md) o desde [!DNL Google Data Manager].
+1. Siempre que sea necesario, cargue datos de origen, incluidas direcciones de correo electrónico con hash o números de teléfono, para atribuirlos a la conversión de una cuenta especificada. Puede completar este paso desde [Search, Social y Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md) o desde [!DNL Google Data Manager].
 
    * En Search, Social y Commerce, puede descargar una plantilla en formato [!DNL Microsoft Excel], escribir los datos de conversión y guardar el archivo localmente y, a continuación, cargar el archivo editado. La plantilla incluye columnas para indicar si se dio el consentimiento del usuario para cargar datos en [!DNL Google] con fines publicitarios y de personalización de anuncios.
 
@@ -74,5 +74,5 @@ Para utilizar esta función, complete los siguientes pasos. Los pasos para crear
 
 >[!MORELIKETHIS]
 >
->* [Crear una acción de conversión para una  [!DNL Google Ads] conversión mejorada para posibles clientes](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
->* [Cargar datos de conversión sin conexión para conversiones mejoradas](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [Crear una acción de conversión para una  [!DNL Google Ads] conversión mejorada para posibles clientes](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
+>* [Cargar datos de conversión sin conexión para conversiones mejoradas](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)

@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # Opciones de seguimiento de conversión para Search, Social y Commerce
 
 Search, Social y Commerce pueden utilizar datos de conversión de los que se realiza un seguimiento de las siguientes maneras:
 
-* **Conversiones rastreadas por Adobe Advertising:** El anunciante inserta una etiqueta de seguimiento de conversión de Adobe Advertising en cada página de conversión. La etiqueta envía los datos de conversión a un servidor de seguimiento. Puede utilizar el píxel de terceros heredado o el píxel de origen más reciente. Consulte &quot;[Comparación de cada método de seguimiento de conversión](#conversion-tracking-comparison)&quot;.
+* **Conversiones rastreadas por Adobe Advertising:** El anunciante inserta una etiqueta de seguimiento de conversión de Adobe Advertising en cada página de conversión. La etiqueta envía los datos de conversión a un servidor de seguimiento. Puede utilizar el píxel de terceros heredado o el píxel de origen más reciente. Consulte &quot;[Comparación de cada método de seguimiento de conversión](#conversion-tracking-comparison)&quot; y &quot;[Generar e implementar una etiqueta de seguimiento de conversión de Adobe Advertising](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md).&quot;
 
 * **Conversiones de Adobe Analytics:** El anunciante usa el seguimiento de Adobe Analytics para todas las conversiones. Esta opción requiere una integración Adobe Advertising-Adobe Analytics. Consulte &quot;[Seguimiento de conversión de Adobe Analytics](conversion-tracking-analytics.md)&quot; para obtener más información.
 

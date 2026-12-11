@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '274'
 ht-degree: 0%
@@ -64,4 +64,4 @@ Esta plantilla anula las plantillas de los niveles superiores y se utiliza sólo
 >* [Acerca de los grupos de productos de compras](product-group-about.md)
 >* [Administrar grupos de productos de compras](product-group-manage.md)
 >* [Filtros de productos de campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/shopping-campaign-product-filters.md)
->* [Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
+>* [Implementar [!DNL Google Ads] campañas de compras](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)

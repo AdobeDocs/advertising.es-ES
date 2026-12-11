@@ -17,7 +17,7 @@ subfeature_v2:
     internal-label: AI features
   - id: fef5c122-6482-4d17-a8ce-4e70b906f1f4
     internal-label: Audiences
-source-git-commit: 0f6d32b5409cc95f09d0b0f28cdeee72a7861892
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '120'
 ht-degree: 0%
@@ -26,7 +26,7 @@ ht-degree: 0%
 
 DSP proporciona agentes asistidos por IA que utilizan peticiones de datos en lenguaje natural para ayudarle con varias tareas:
 
-* [Buscar contenido conceptual y explicativo](/help/dsp/agent-chat.md)
+* [Buscar contenido conceptual y explicativo](/help/dsp/ai-assistant/documentation-search.md)
 
 * Asistente de IA unificado:
 

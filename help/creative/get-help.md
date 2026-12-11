@@ -17,7 +17,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: faa6de4fca9b018a704740bbdc3aa5369ee11721
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '183'
 ht-degree: 0%
@@ -30,7 +30,7 @@ Puede enviar una consulta asistida por IA en toda la documentación de [!DNL Cre
 
 ## Búsqueda de información mediante una interfaz de chat asistida por IA
 
-Consulte &quot;[Buscar documentación del producto mediante una interfaz de chat asistida por IA](/help/dsp/agent-chat.md)&quot;.
+Consulte &quot;[Buscar documentación del producto mediante una interfaz de chat asistida por IA](/help/dsp/ai-assistant/documentation-search.md)&quot;.
 
 ## Abrir una guía de usuario completa
 

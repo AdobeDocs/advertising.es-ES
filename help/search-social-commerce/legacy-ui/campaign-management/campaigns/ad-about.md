@@ -16,7 +16,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '918'
 ht-degree: 0%
@@ -55,7 +55,7 @@ Puede crear y administrar tipos de anuncios admitidos para grupos de anuncios de
 
   Puede controlar qué productos se muestran con los anuncios de compra de [!DNL Microsoft Advertising] configurando grupos de productos independientes para el grupo de anuncios desde la vista [!UICONTROL Campaigns] > [!UICONTROL Campaigns] > [!UICONTROL Product Groups].
 
-  Para obtener más información acerca del flujo de trabajo para anuncios de productos o compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)&quot;.  Para obtener información adicional sobre anuncios de productos, consulte la [documentación de Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
+  Para obtener más información acerca del flujo de trabajo para anuncios de productos o compras, consulte &quot;[Implementar [!DNL Microsoft Advertising] campañas de compras](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)&quot;.  Para obtener información adicional sobre anuncios de productos, consulte la [documentación de Microsoft Advertising](https://help.ads.microsoft.com/#apex/3/en/51082).
 
 * Anuncios de búsqueda interactivos para [!DNL Google Ads] y [!DNL Microsoft Advertising] campañas en la red de búsqueda. La red de anuncios organiza dinámicamente anuncios de búsqueda adaptables basados en texto a partir de un conjunto de títulos y descripciones de anuncios, favoreciendo combinaciones que funcionan bien juntas. El anuncio incluye hasta tres titulares, dos descripciones y una URL personalizable desde la URL base y los campos opcionales ruta1 y ruta2. Si lo desea, puede anclar títulos de anuncios y descripciones a posiciones específicas.
 
