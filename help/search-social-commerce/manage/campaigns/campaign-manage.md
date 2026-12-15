@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2401'
+source-wordcount: '2392'
 ht-degree: 0%
 ---
 # Administración de campañas
@@ -110,7 +110,7 @@ Puede editar la configuración de campañas individuales. También puede editar 
 
    * Mantenga el cursor sobre el nombre de la entidad y haga clic en **[!UICONTROL ...]>[!UICONTROL Edit]**.
 
-   * Seleccione la casilla de verificación situada junto a la campaña. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Edit]**.
+   * Select activa la casilla de verificación situada junto a la campaña. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Edit]**.
 
 1. Edite [Baidu](/help/search-social-commerce/manage/campaigns/campaign-settings-baidu.md), [ChatGPT Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md), [Google Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md), [LY Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-ly.md), <!-- [Meta Ads](/help/search-social-commerce/manage/campaigns/campaign-settings-meta.md), --> Configuración de la campaña [Microsoft Advertising](/help/search-social-commerce/manage/campaigns/campaign-settings-microsoft.md) o [Yandex](/help/search-social-commerce/manage/campaigns/campaign-settings-yandex.md).
 
@@ -150,7 +150,7 @@ También puede eliminar (lo que se conoce como &quot;archivo&quot; dentro de [!D
 
    * Mantenga el cursor sobre la fila de la campaña y haga clic en **[!UICONTROL ...]>[!UICONTROL Delete]**.
 
-   * Mantenga el cursor sobre la fila de la campaña y haga clic en ![Editar](/help/search-social-commerce/assets/edit.png "Editar") junto a la columna [!UICONTROL Status]. Seleccione **[!UICONTROL Deleted]**.
+   * Mantenga el cursor sobre la fila de la campaña y haga clic en ![Editar](/help/search-social-commerce/assets/edit.png "Editar") junto a la columna [!UICONTROL Status]. Select **[!UICONTROL Deleted]**.
 
 ## Asignación de campañas a un portafolio {#campaign-portfolio}
 
@@ -166,11 +166,11 @@ No todos los tipos de campañas y redes de anuncios cumplen los requisitos para 
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña para asignarla a un solo portafolio.
+1. Select activa la casilla de verificación situada junto a cada campaña para asignarla a un único portafolio.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Existing Portfolio]** .
 
-1. Seleccione el portafolio.
+1. Select el portafolio.
 
 1. Haga clic en **[!UICONTROL Assign Now]**.
 
@@ -178,7 +178,7 @@ No todos los tipos de campañas y redes de anuncios cumplen los requisitos para 
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña para la que desea crear el nuevo portafolio.
+1. Select marca la casilla de verificación situada junto a cada campaña para la que desea crear el nuevo portafolio.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL New Portfolio]**.
 
@@ -196,11 +196,11 @@ Al eliminar una campaña de un portafolio, Buscar, Social y Commerce no pueden o
 
 La acción se registra en el historial de cambios del portafolio.
 
-Para obtener más información sobre la optimización, consulte la Guía de optimización, que está disponible en Search, Social y Commerce.
+Para obtener más información acerca de la optimización, consulte &quot;[Acerca de los portafolios](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Portfolios]**.
 
-1. Seleccione la casilla de verificación situada junto al portafolio.
+1. Select activa la casilla de verificación situada junto al portafolio.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Edit]**.
 
@@ -230,11 +230,11 @@ Puede asignar una sola restricción a una o varias campañas.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña a la que desea asignar una sola restricción.
+1. Select activa la casilla de verificación situada junto a cada campaña a la que desea asignar una sola restricción.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Seleccione la restricción.
+1. Select la restricción.
 
 1. Haga clic en **[!UICONTROL Assign Now]**.
 
@@ -242,13 +242,13 @@ Puede asignar una sola restricción a una o varias campañas.
 
 1. En **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, seleccione la vista del componente de cuenta.
 
-1. Seleccione la casilla de verificación situada junto a cada fila correspondiente.
+1. Select activa la casilla de verificación situada junto a cada fila relevante.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas situada encima de la tabla de datos, haga clic en **[!UICONTROL More]** y, a continuación, en **[!UICONTROL Assign]** > **[!UICONTROL Constraint]**.
 
-1. Seleccione la restricción aplicable.
+1. Select la restricción aplicable.
 
 1. (Opcional) Introduzca detalles adicionales:
 
@@ -262,7 +262,7 @@ Puede asignar una sola restricción a una o varias campañas.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña para anular la asignación de restricciones.
+1. Select activa la casilla de verificación situada junto a cada campaña para anular la asignación de restricciones.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -276,9 +276,9 @@ Puede asignar una sola restricción a una o varias campañas.
 
 1. En **[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Campaigns] >[!UICONTROL Campaigns]**, seleccione la vista del componente de cuenta.
 
-1. Seleccione la casilla de verificación situada junto a cada componente del que desea quitar la restricción.
+1. Select activa la casilla de verificación situada junto a cada componente del que desea quitar la restricción.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas situada encima de la tabla de datos, haga clic en **[!UICONTROL More]** y, a continuación, en **[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**.
 
@@ -294,11 +294,11 @@ Puede asignar una sola restricción de destino a una o varias campañas.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña a la que desea asignar una sola restricción de destino.
+1. Select activa la casilla de verificación situada junto a cada campaña a la que se asigna una sola restricción de destino.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Target Constraint]**.
 
-1. Seleccione la restricción.
+1. Select la restricción.
 
 1. Haga clic en **[!UICONTROL Assign Now]**.
 
@@ -306,7 +306,7 @@ Puede asignar una sola restricción de destino a una o varias campañas.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña de la que desea anular la asignación de una restricción de destino.
+1. Select marca la casilla de verificación situada junto a cada campaña de la que se anula la asignación de una restricción de destino.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **-[!UICONTROL Unassign]** > **[!UICONTROL Target Constraint]**.
 
@@ -322,9 +322,9 @@ Puede asignar una sola restricción de destino a una o varias campañas.
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña a la que desea asignar un valor de etiqueta.
+1. Select activa la casilla de verificación situada junto a cada campaña a la que desea asignar un valor de etiqueta.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**.
 
@@ -354,13 +354,13 @@ Al eliminar un valor de clasificación, se elimina la asociación con el compone
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]>[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto a cada campaña de la que desea quitar un valor de etiqueta.
+1. Select marca la casilla de verificación situada junto a cada campaña de la que va a quitar un valor de etiqueta.
 
-   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Seleccionar varias filas](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
+   Para obtener sugerencias sobre cómo seleccionar varias filas, consulte &quot;[Select multiple rows](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**.
 
-1. Seleccione la casilla de verificación situada junto a cada valor de clasificación que desee eliminar de las entidades seleccionadas.
+1. Select marca la casilla de verificación situada junto a cada valor de clasificación que se va a eliminar de las entidades seleccionadas.
 
    Para seleccionar todos los valores asignados, haga clic en **[!UICONTROL Select All]**. Para anular la selección de todos los valores asignados, haga clic en **[!UICONTROL Deselect All]**.
 
@@ -444,7 +444,7 @@ También puede [sincronizar datos de todas las campañas de una cuenta](/help/se
 
 1. En el menú principal, haga clic en **[!UICONTROL Manage]** > **[!UICONTROL Campaigns]**.
 
-1. Seleccione la casilla de verificación situada junto al nombre de cada campaña que desee sincronizar.
+1. Select activa la casilla de verificación situada junto al nombre de cada campaña que se va a sincronizar.
 
 1. En la barra de herramientas de acciones masivas, haga clic en **[!UICONTROL ... More Actions]** > **[!UICONTROL Sync]**.
 

@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # Preguntas frecuentes sobre los informes personalizados
@@ -75,7 +75,7 @@ Cuando la fila incluye datos para campañas de búsqueda con contenido habilitad
 +++Debido a cambios estacionales o de mercado, mis informes muestran datos atípicos. ¿Afecta esto a las ofertas una vez que cambian las condiciones?
 La capacidad de optimización crea diariamente sus modelos de ingresos para cada unidad de oferta para garantizar que identifique las tendencias y responda inmediatamente a ellas, y los modelos incorporan datos históricos a largo plazo para ayudar a predecir el rendimiento estacional. La configuración de [semivida del modelo de ingresos](/help/search-social-commerce/glossary.md#q-r) del portafolio también determina hasta qué punto se ponderan los datos de ingresos recientes. La práctica recomendada es reducir la semivida durante un período de rendimiento atípico, pero aumentarla después de ajustar el modelo de ingresos. Si tiene alguna pregunta sobre si es necesario ajustar la semivida, póngase en contacto con el equipo de cuenta de Adobe.
 
-Si no desea que los datos del periodo afecten a las pujas futuras, puede optar por excluir esas fechas del modelo. Póngase en contacto con el equipo de su cuenta de Adobe para excluir las fechas.
+Si no deseas que los datos del periodo afecten a las pujas futuras, puedes [excluir esas fechas de los modelos](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates).
 +++
 
 +++¿Puedo crear un informe con una métrica de propiedad de cuenta específica, como [!UICONTROL Device] o [!UICONTROL Objective Name]?

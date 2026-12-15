@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # Analice los informes para restringir las palabras clave y la configuración de campañas
@@ -31,7 +31,7 @@ Los informes avanzados pueden ayudarle a tomar decisiones estratégicas sobre la
 
 * Sea prudente a la hora de excluir sitios web de sus campañas, ya que los cambios de contenido y mercado pueden cambiar rápidamente el valor del tráfico de un sitio.
 
-Para obtener más información sobre cómo ajustar las palabras clave y la configuración de campañas, consulte &quot;Ajuste de las estrategias del portafolio&quot; en la sección Portafolios de la Guía de optimización, que está disponible en Search, Social y Commerce.<!-- verify convention for referencing Optimization Guide here -->
+Para obtener más información sobre cómo ajustar las palabras clave y la configuración de la campaña, consulte &quot;[Supervisión y administración del rendimiento del portafolio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)&quot;.
 
 >[!TIP]
 >
