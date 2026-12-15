@@ -20,14 +20,16 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # (Nueva IU) Configuración de Portfolio
 
 *característica de Beta*
+
+Para obtener descripciones de tipos de portafolios y compatibilidad con la optimización según la estrategia de oferta, consulte &quot;[Acerca de los portafolios](portfolio-about.md#optimization-by-bid-strategy)&quot;.
 
 Para obtener más información sobre la configuración del portafolio, consulte la Guía de optimización, que está disponible en Search, Social y Commerce.
 

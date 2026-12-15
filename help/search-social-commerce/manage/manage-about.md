@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # Acerca de la administración de campañas y portafolios
@@ -61,6 +61,8 @@ Para habilitar la optimización del portafolio, [cree un portafolio](/help/searc
 
 Para ver la secuencia de configuración detallada, consulte &quot;[Configurar cuentas y campañas de red de anuncios](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)&quot;.
 
+Para la configuración e inicio del portafolio, consulte &quot;[Información general sobre el inicio y administración de portafolios](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)&quot;.
+
 ## Monitorización del rendimiento de campañas y portafolios {#monitor-performance}
 
 El equipo de la cuenta, la agencia o el anunciante es responsable de supervisar el rendimiento y realizar ajustes, según los términos del contrato de servicio. Rutinariamente:
@@ -76,6 +78,8 @@ El equipo de la cuenta, la agencia o el anunciante es responsable de supervisar 
 * Utilice [simulaciones](/help/search-social-commerce/plan/simulations/simulation-about.md), cuando estén disponibles, para evaluar los efectos previstos de diferentes niveles de gasto.
 
 * Investigue las diferencias entre las conversiones notificadas y los datos de origen. Consulte las instrucciones para los datos de conversión de [!DNL Google Ads] y [!DNL Microsoft Advertising] en los vínculos relacionados.
+
+Para obtener instrucciones de supervisión y ajuste específicas del portafolio, consulte &quot;[Supervisión y administración del rendimiento del portafolio](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)&quot;.
 
 ## Ajuste de campañas y portafolios
 

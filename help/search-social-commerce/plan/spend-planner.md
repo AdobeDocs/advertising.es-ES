@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ Los informes de recomendación de gasto incluyen los siguientes datos:
 
 * Dos gráficos circulares que muestran el gasto y los ingresos esperados o la distribución de clics por portafolio para 1\) los objetivos de gasto actuales y 2\) los objetivos de gasto propuestos.
 
-* Un gráfico de barras para cada uno de los portafolios, que muestra el gasto diario recomendado (coste) y la distribución de ingresos prevista o la distribución de clics cuando se mantiene el objetivo de gasto diario total actual en todos los portafolios seleccionados, o para un objetivo de gasto total propuesto. Si lo desea, puede aplicar los objetivos de gasto recomendados a los portafolios seleccionados, lo que afecta a las ofertas en el siguiente ciclo de ejecución de ofertas.
+* Un gráfico de barras para cada uno de los portafolios, que muestra el gasto diario recomendado (coste) y la distribución de ingresos prevista o la distribución de clics cuando se mantiene el objetivo de gasto diario total actual en todos los portafolios seleccionados, o para un objetivo de gasto total propuesto. Opcionalmente, puede aplicar los objetivos de gasto recomendados a los portafolios seleccionados, lo que afecta las ofertas en el [siguiente ciclo de ejecución de ofertas](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md).
 
 ## Acciones disponibles
 
@@ -59,13 +59,13 @@ Los informes de recomendación de gasto incluyen los siguientes datos:
 
    1. Haga clic en **[!UICONTROL Select Objective]**.
 
-   1. Seleccione el objetivo del portafolio.
+   1. Select cumple el objetivo del portafolio.
 
-   1. Seleccione la moneda.
+   1. Select la divisa.
 
-   1. (Opcional) Seleccione una estrategia de gasto de portafolio para filtrar aún más la lista de portafolios.
+   1. (Opcional) Select utiliza una estrategia de gasto en portafolios para filtrar aún más la lista de portafolios.
 
-   1. Seleccione la casilla de verificación situada junto a cada portafolio que desee incluir.
+   1. Select marca la casilla de verificación situada junto a cada portafolio que se va a incluir.
 
       Solo se enumeran los portafolios optimizados y activos con los parámetros seleccionados.
 
@@ -87,13 +87,13 @@ Los informes de recomendación de gasto incluyen los siguientes datos:
 
 1. Ver datos utilizando los presupuestos actuales combinados para los portafolios seleccionados:
 
-   1. Seleccione el objetivo del portafolio.
+   1. Select cumple el objetivo del portafolio.
 
-   1. Seleccione la moneda.
+   1. Select la divisa.
 
-   1. (Opcional) Seleccione una estrategia de gasto de portafolio para filtrar aún más la lista de portafolios.
+   1. (Opcional) Select utiliza una estrategia de gasto en portafolios para filtrar aún más la lista de portafolios.
 
-   1. Seleccione la casilla de verificación situada junto a cada portafolio que desee incluir. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a [!UICONTROL Portfolios].
+   1. Select marca la casilla de verificación situada junto a cada portafolio que se va a incluir. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a [!UICONTROL Portfolios].
 
       Solo se enumeran los portafolios optimizados y activos con los parámetros seleccionados.
 
@@ -116,7 +116,7 @@ Los informes de recomendación de gasto incluyen los siguientes datos:
 
 1. [Generar un informe de recomendación de gastos](#spend-recommendations-generate) para uno o más portafolios con presupuestos diarios.
 
-1. Seleccione la casilla de verificación situada junto a cada portafolio para el que desee aplicar el objetivo de gasto recomendado. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a **[!UICONTROL Select All Recommendations]**.
+1. Select marca la casilla de verificación situada junto a cada portafolio para el que desea aplicar el objetivo de gasto recomendado. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a **[!UICONTROL Select All Recommendations]**.
 
 1. Haga clic en **[!UICONTROL Apply Selected Recommendations]**.
 
@@ -133,7 +133,7 @@ Los informes de recomendación de gasto incluyen los siguientes datos:
 
 1. [Generar un informe de recomendación de gastos](#spend-recommendations-generate-legacy) para uno o más portafolios con presupuestos diarios.
 
-1. Seleccione la casilla de verificación situada junto a cada portafolio para el que desee aplicar el objetivo de gasto recomendado. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a **[!UICONTROL Select All Recommendations]**.
+1. Select marca la casilla de verificación situada junto a cada portafolio para el que desea aplicar el objetivo de gasto recomendado. Para seleccionar todos los portafolios, active la casilla de verificación situada junto a **[!UICONTROL Select All Recommendations]**.
 
 1. Haga clic en **[!UICONTROL Apply Selected Recommendations]**.
 

@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ Todos los cambios realizados en el estado del portafolio se registran en su hist
 
    * Para optimizar (iniciar) un portafolio activo:
 
-     1. Seleccione **[!UICONTROL Optimized]**.
+     1. Select **[!UICONTROL Optimized]**.
 
      1. En el mensaje de confirmación, haga clic en **[!UICONTROL Update]**.
 
@@ -52,7 +52,7 @@ Todos los cambios realizados en el estado del portafolio se registran en su hist
      >[!NOTE]
      >
      >* Puede cambiar el estado a optimizado solo si el portafolio ya está activo y contiene al menos una campaña activa con al menos un anuncio activo y una palabra clave/ubicación.
-     >* Antes de cambiar el estado a optimizado, debe implementar etiquetas de seguimiento de conversión en las páginas web del anunciante. Además, la práctica recomendada es realizar un análisis de línea de base.
+     >* Antes de cambiar el estado a optimizado, debe implementar etiquetas de seguimiento de conversión en las páginas web del anunciante. Además, se recomienda [realizar un análisis de línea de base](portfolio-establish-baseline.md).
      >* Cuando inicie un nuevo portafolio, asegúrese de que la fecha de inicio sea hoy o más tarde.
      >* Evite cambiar el portafolio en la primera semana después de la optimización, aunque el rendimiento sea volátil.
      >* Una vez que Search, Social y Commerce empiecen a optimizar un portafolio, déjelo administrar todo el presupuesto de campaña futuro y (cuando corresponda) el cambio de oferta (cuando corresponda). Search, Social y Commerce sobrescribirán los cambios que realice desde la red de publicidad.
@@ -74,7 +74,7 @@ Solo puede eliminar portafolios inactivos. Si el portafolio está optimizado o a
 
    * Para eliminar uno o varios portafolios inactivos:
 
-     1. Active la casilla de verificación situada junto a cada portafolio inactivo que desee eliminar.
+     1. Select activa la casilla de verificación situada junto a cada portafolio inactivo que desee eliminar.
 
      1. En la barra de herramientas de acciones masivas, haga clic en ![Eliminar](/help/search-social-commerce/assets/delete-new.png "Eliminar").
 
