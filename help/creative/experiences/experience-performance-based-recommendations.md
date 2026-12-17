@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # Recomendaciones basadas en el rendimiento para anuncios estándar
@@ -36,7 +36,7 @@ Recommendations le ayuda a decidir qué contenido de publicidad cambiar. No camb
 
 ## Disponibilidad {#availability}
 
-La característica **[!UICONTROL Recommendations]** debe estar habilitada para su cuenta. La columna **[!UICONTROL Recommendations]** está disponible en las vistas de tarjeta y tabla de **[!UICONTROL Experiences]** para los usuarios con acceso a la característica, independientemente de si **[!UICONTROL Metrics]** está habilitado o no.
+Póngase en contacto con el equipo de su cuenta de Adobe para suscribirse a la función **[!UICONTROL Recommendations]**.
 
 La generación de anuncios basada en recomendaciones está disponible para los creativos de visualización de HTML5. Para una experiencia con segmentación del árbol de decisiones, el paquete seleccionado debe contener al menos un elemento creativo flexible. Para una experiencia sin segmentación del árbol de decisiones, el elemento creativo seleccionado debe ser flexible.
 

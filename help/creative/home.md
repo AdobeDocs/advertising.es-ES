@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # Novedades de [!DNL Creative] 2.0
@@ -35,6 +35,7 @@ Las siguientes funciones son nuevas o han cambiado recientemente.
 
 | Fecha | Función | Descripción | Para obtener más información |
 | ---- | ------- | ----------- | -------------------- |
+| 19 de noviembre de 2026 | Recomendaciones basadas en el rendimiento para anuncios estándar | (Funcionalidad de Beta) Revise las sugerencias basadas en el rendimiento de los anuncios estándar de la columna [!UICONTROL Recommendations] en [!UICONTROL Experiences]. Descargue recomendaciones o use [!UICONTROL Ad Variations Generator] para crear variaciones de elementos creativos flexibles de HTML5 aptos y, a continuación, guarde y asigne los nuevos anuncios a la experiencia.<br><br>Para usar la característica, comuníquese con el equipo de cuenta de Adobe. | Consulte &quot;[Recomendaciones basadas en el rendimiento para anuncios estándar](/help/creative/experiences/experience-performance-based-recommendations.md)&quot;. |
 | 6 de noviembre de 2026 | Nueva interfaz de usuario [!DNL Creative Library] | Ahora puede importar etiquetas de publicidad para uno o más creativos alojados en servidores de publicidad de terceros mediante una hoja de tráfico de. La interfaz de usuario heredada sigue siendo compatible con la introducción de una etiqueta de anuncio para un único creativo de terceros. | Consulte &quot;[Acerca de sus bibliotecas creativas](/help/creative/creative-libraries/creative-libraries-about.md)&quot; y &quot;[Agregar elementos creativos estándar a una biblioteca creativa](/help/creative/creative-libraries/creative-add-standard.md)&quot;. |
 | 4 de noviembre de 2026 | [!DNL Creative Studio] | (Ya no está en versión beta) Utilice IA para generar plantillas de anuncios en pantalla a partir de una imagen de anuncio en pantalla estática existente o de un mensaje de texto. | Consulte &quot;[Administrar plantillas de publicidad en [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md)&quot;. |
 | 28 de octubre de 2026 | Editor del árbol de decisiones impulsado por IA | (Función de Beta) Ahora puede crear y editar experiencias con segmentación de árbol de decisiones mediante un editor controlado por IA. Describa la estructura de segmentación o los cambios que desee en una conversación en lenguaje natural y revise el árbol de decisiones resultante. También puede editar el lienzo directamente para administrar nodos de destino, asignar paquetes creativos y configurar direcciones URL de optimización, programación y seguimiento creativos. El editor controlado por IA se abre de forma predeterminada; el editor manual permanece disponible. | Consulte &quot;[Diseño del árbol de decisión](/help/creative/experiences/experience-decision-tree.md)&quot;, &quot;[Crear una experiencia con segmentación](/help/creative/experiences/experience-create-targeting.md)&quot; y &quot;[Editar una experiencia con segmentación](/help/creative/experiences/experience-edit-targeting.md)&quot;. |
